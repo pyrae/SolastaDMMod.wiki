@@ -2,10 +2,11 @@
 
 ## Install
 
-1. Install **Unity Mod Manager 0.24.0 to 0.27.10**. Don't install a newer one; the DM Mod needs 0.27.10 or older.
-2. Install **Unfinished Business** (tested with 1.5.97.127).
-3. Copy the `SolastaDMMod` folder into `<Solasta folder>\Mods\SolastaDMMod\`.
-4. Give every player the **same** version. See [[Sharing the mod with players|DM-Sharing-the-Mod]].
+1. Have **all of Solasta's DLCs** installed (Primal Calling, Lost Valley, Palace of Ice, Inner Strength; the *Lightbringers Edition* has them all), and make sure your players do too. The mod was only built and tested that way.
+2. Install **Unity Mod Manager 0.24.0 to 0.27.10**. Don't install a newer one; the DM Mod needs 0.27.10 or older.
+3. Install **Unfinished Business** (tested with 1.5.97.127).
+4. Copy the `SolastaDMMod` folder into `<Solasta folder>\Mods\SolastaDMMod\`.
+5. Give every player the **same** version. See [[Sharing the mod with players|DM-Sharing-the-Mod]].
 
 After every new build: copy it to your PC **and** every player's PC, then restart the game. A reload inside the game isn't enough.
 
@@ -15,6 +16,7 @@ After every new build: copy it to your PC **and** every player's PC, then restar
 2. Load your campaign or a save.
 3. Players join.
 4. On a map, the **DM toolbar** appears: DM menu | Control | Fog | Pause/Resume. See [[Toolbar and hotkeys|DM-Toolbar-and-Hotkeys]].
+5. **Sideline your own heroes.** Open the DM menu → **Party** tab and sideline the heroes your PC brought, so they stay out of play. The camera then follows the players' party.
 
 Rules to know:
 - Only the DM can save.

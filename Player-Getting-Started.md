@@ -4,7 +4,7 @@ You're joining a game run by a live Dungeon Master (DM). The DM hosts; you join.
 
 ## What you need installed
 
-1. *Solasta: Crown of the Magister*
+1. *Solasta: Crown of the Magister* **with all of its DLCs** (Primal Calling, Lost Valley, Palace of Ice, Inner Strength; the *Lightbringers Edition* has them all). The mod was only built and tested that way.
 2. **Unity Mod Manager**, version 0.24.0 to 0.27.10 (not newer)
 3. **Unfinished Business** mod (the DM will tell you which version; tested with 1.5.97.127)
 4. **Solasta DM Mod**, the **same version as the DM's** (latest: 0.23.4)

@@ -6,7 +6,9 @@ Open with the **DM menu** button or **Ctrl+Shift+U**. Lists show as buttons; **R
 Any monster in the game or the campaign. Search, filter by challenge rating and type, choose how many and a surprise setting, then click on the map to place them. Synced to every PC.
 
 ## Party
-Sideline an absent player's heroes (they move to the inactive party list and are "removed from the game"), and bring them back later.
+Sideline heroes (they move to the inactive party list and are "removed from the game"), and bring them back later. Use it for:
+- **Your own heroes as DM:** sideline them at the start of each session so they stay out of play.
+- **An absent player's heroes.**
 
 ## Cast spell
 - Cast any spell on anyone from an invisible caster: traps, healing, raise dead, and so on.

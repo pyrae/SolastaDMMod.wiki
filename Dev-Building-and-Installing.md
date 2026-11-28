@@ -12,6 +12,7 @@
 4. Check that the version matches everywhere. Mismatched builds can desync.
 
 ## Requirements
+- **All Solasta DLCs** (Primal Calling, Lost Valley, Palace of Ice, Inner Strength). Built and tested only with every DLC installed.
 - **Unity Mod Manager 0.24.0 to 0.27.10.** Don't move to a newer Unity Mod Manager; the mod is pinned at 0.27.10 or older.
 - **Unfinished Business** (tested 1.5.97.127).
 
