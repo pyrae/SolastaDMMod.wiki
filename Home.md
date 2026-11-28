@@ -24,5 +24,5 @@ A Unity Mod Manager mod for *Solasta: Crown of the Magister* that lets one perso
 
 - *Solasta: Crown of the Magister*
 - **All of Solasta's DLCs:** Primal Calling, Lost Valley, Palace of Ice and Inner Strength. The *Lightbringers Edition* on Steam bundles the game with all of them. The DM Mod was built and tested only with every DLC installed; without them it hasn't been tested.
-- **Unity Mod Manager 0.24.0 to 0.27.10.** Don't use a newer Unity Mod Manager; the mod needs 0.27.10 or older.
-- **Unfinished Business** (tested with 1.5.97.127)
+- **Unity Mod Manager 0.24.0 to 0.27.10.** Don't use a newer Unity Mod Manager; the mod needs 0.27.10 or older. [Download](https://www.nexusmods.com/site/mods/21)
+- **Unfinished Business** (tested with 1.5.97.127): [download](https://github.com/EnderWiggin/SolastaUnfinishedBusiness/releases)

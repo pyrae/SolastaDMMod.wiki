@@ -6,7 +6,7 @@ As the DM you host the game. Your players join, and you get a set of tools to ru
 
 1. **Have all of Solasta's DLCs installed:** Primal Calling, Lost Valley, Palace of Ice and Inner Strength. (The *Lightbringers Edition* on Steam includes them all.) Your players need them too. The DM Mod has only been tested with every DLC installed.
 2. **Install Unity Mod Manager**, version **0.24.0 to 0.27.10**, from [Nexus Mods](https://www.nexusmods.com/site/mods/21). Newer versions don't work with the DM Mod.
-3. **Install Unfinished Business** (tested with version 1.5.97.127).
+3. **Install Unfinished Business** from its [releases page on GitHub](https://github.com/EnderWiggin/SolastaUnfinishedBusiness/releases) (tested with version 1.5.97.127).
 4. **Install the DM Mod:** put the `SolastaDMMod` folder into your game's `Mods` folder. (To find the game folder in Steam: right-click *Solasta* → **Manage** → **Browse local files**.)
 5. **Get your players set up** with the exact same version. See [[Sharing the mod with players|DM-Sharing-the-Mod]].
 

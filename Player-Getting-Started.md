@@ -11,7 +11,7 @@ Welcome! You're joining a game of *Solasta* run by a live Dungeon Master (DM). T
 | **Unfinished Business** | A popular Solasta mod that the DM Mod is built on. Ask your DM which version to install. |
 | **Solasta DM Mod** | This mod. Your DM sends it to you as a zip file. |
 
-Download Unity Mod Manager from [Nexus Mods](https://www.nexusmods.com/site/mods/21) (pick a version from 0.24.0 to 0.27.10). Your DM can point you to Unfinished Business.
+Download Unity Mod Manager from [Nexus Mods](https://www.nexusmods.com/site/mods/21) (pick a version from 0.24.0 to 0.27.10). Download Unfinished Business from its [releases page on GitHub](https://github.com/EnderWiggin/SolastaUnfinishedBusiness/releases); ask your DM which version (tested with 1.5.97.127).
 
 ## Install the DM Mod
 

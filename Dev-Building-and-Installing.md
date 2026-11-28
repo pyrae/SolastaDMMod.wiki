@@ -3,7 +3,7 @@
 ## What you need
 - *Solasta: Crown of the Magister* with **all DLCs** (Primal Calling, Lost Valley, Palace of Ice, Inner Strength). The mod is only built and tested that way.
 - **Unity Mod Manager 0.24.0 to 0.27.10** installed for Solasta. Newer versions aren't supported.
-- **Unfinished Business** (tested with 1.5.97.127).
+- **Unfinished Business** (tested with 1.5.97.127), from its [releases page](https://github.com/EnderWiggin/SolastaUnfinishedBusiness/releases).
 - **Visual Studio 2022**, or the .NET SDK for command-line builds.
 
 ## Build
