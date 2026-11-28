@@ -15,7 +15,7 @@ A Unity Mod Manager mod for *Solasta: Crown of the Magister* that lets one perso
 ## The basics in one minute
 
 - **The host is the DM.** Whoever hosts the multiplayer room is the DM for that session. Only the DM can save. If the DM leaves, everyone goes back to the main menu.
-- **The DM sidelines their own heroes.** The host's heroes stay out of play: the DM sidelines them in the DM menu's **Party** tab. See [DM: Getting started](DM-Getting-Started).
+- **The DM sidelines a placeholder character.** The game makes the DM bring at least one character into the game. It's only a placeholder for the DM, so the DM sidelines it (takes it out of play) in the DM menu's **Party** tab. See [DM: Getting started](DM-Getting-Started).
 - **Everyone needs the mod.** The DM and every player need the same version of the DM Mod, plus all of Solasta's DLCs, Unity Mod Manager **0.24.0 to 0.27.10** and the Unfinished Business mod (see Requirements below).
 - **DM tools are multiplayer only.**
 - **Nothing names the DM.** When the DM casts a spell or sets off a trap, players don't see who did it.

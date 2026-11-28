@@ -1,27 +1,28 @@
 # DM: Travel and voting
 
-## Votes
-Players vote; you see the counts and decide. You never vote. What players can vote on is described in [[Player: Voting|Player-Voting]].
+## How voting works
+Players don't make group decisions directly: they vote, and you decide. You can see every vote, and you never vote yourself. What it looks like for players: [[Player: Voting|Player-Voting]].
 
-| Vote | What you see | What you do |
+| What they vote on | Where you see the votes | What you do |
 |---|---|---|
-| **Where to travel** (place + pace) | Counts on the map markers, a **Trip votes** banner at the top of the campaign map, and counts in the travel window | Pick the place and pace and start travel yourself |
-| **Encounter window** (Fight / Ambush / Avoid / Proceed) | Counts on the buttons | Click the choice |
-| **Rest** | A **Rest votes** panel (top center) | **Start short rest / Start long rest / Clear votes** |
+| **Where to travel** (place and pace) | Counts on the map, a **Trip votes** banner at the top of the campaign map, and in the travel window | Choose the place and pace and start the trip |
+| **Road encounters** (Fight / Ambush / Avoid / Proceed) | Counts on the buttons | Click the choice you want |
+| **Resting** | A **Rest votes** panel at the top of the screen | **Start short rest**, **Start long rest** or **Clear votes** |
 
-### Starting rests
-- Your **Start long rest** works anywhere; no bed is needed.
-- If the game refuses (for example "rested too recently"), the panel shows the reason with **Rest anyway / Wait for a new day, then rest / Cancel**. There's no timer.
-- Rest votes clear when you start a rest or the wait.
+### Starting a rest
+- When you start a long rest it works anywhere; no bed or campfire needed.
+- If the game won't allow it (for example, the party rested too recently), the panel tells you why and offers **Rest anyway**, **Wait for a new day, then rest**, or **Cancel**.
+- Rest votes are cleared once you start a rest.
 
-## Travel encounters (Travel tab)
-- Turn the encounter roll on or off.
-- **Fight now:** start an encounter yourself.
-- A panel pre-filled from the road's encounter table, with an **ENCOUNTER - DM** banner when one comes up.
-- Choose the fight map from this road's maps, or **Any fight map...**
-- **Custom monsters...** builds a fight from any monsters, using the same search and filters as Spawn mobs.
+## Road encounters (Travel tab)
+While the party travels on the campaign map, the **Travel** tab lets you run encounters:
+- **Encounter rolls on or off:** let the game roll random encounters, or turn them off.
+- **Fight now:** start an encounter whenever you like.
+- When an encounter comes up, a panel opens, filled in from that road's encounter list, and you see an **ENCOUNTER - DM** banner.
+- **Pick the battle map:** from this road's maps, or **Any fight map...** for the full list.
+- **Custom monsters...:** build your own fight from any monsters, using the same search as Spawn mobs.
 
-Travel fights happen on the game's own fight maps, not on your Dungeon Maker locations.
+Road fights take place on the game's own battle maps, not on maps you built.
 
-## Saves on fight maps
-The game doesn't store the campaign name in saves made on fight maps, which used to stop them loading in multiplayer. The DM Mod keeps a list in `Mods\SolastaDMMod\campaign-names.txt` and fills the name in, so those saves load. Only the DM's PC needs the list.
+## Saving during a road fight
+Normally, saves made on those battle maps can't be loaded in multiplayer. The DM Mod fixes this automatically by keeping a small list (`campaign-names.txt`) on your PC. Only your PC needs it.

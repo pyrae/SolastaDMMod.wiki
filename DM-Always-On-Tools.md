@@ -1,40 +1,44 @@
 # DM: Always-on tools
 
-These work without opening the DM menu.
+These work by themselves or from the toolbar; you don't need the DM menu.
 
 ## Pause
-The current action finishes, then nobody acts until you unpause. Players' clicks are dropped, and their keys are limited to Esc, I, M, J and the camera keys.
+Whatever is happening finishes, then nobody can act until you unpause. Players can still open their menu, inventory, map and journal, and move the camera.
 
-## Fog view (your screen only)
-Black fog becomes see-through (strength in Settings, 0 = clear), and monsters the party can't see get **unseen** / **hidden** tags. Players' screens don't change.
+## Fog view
+The black fog of war becomes see-through **on your screen only**, so you can see where everything is. Monsters the party can't see are labeled **unseen** or **hidden**. Set how see-through it is in Settings.
 
-## Zoom
-Past the game's highest zoom, the mouse wheel keeps lifting the camera (x1.15 per notch). A banner shows the factor and height.
+## Extra zoom
+Keep scrolling out past the game's normal limit to see more of the map. A small banner shows how far out you are.
 
-## Camera fix
-If you have no active heroes on the map, the camera follows the party until you press WASD.
+## Camera follows the party
+Since your placeholder character is sidelined, the camera follows the players' party. Press W, A, S or D to move it yourself.
 
 ## Surprise
-When monsters start a fight, everything pauses and you choose who is surprised, or let the game decide.
+When monsters start a fight, the game pauses and asks you who is surprised. You can also let the game decide.
 
-## Turns (combat)
-**End turn** and **Skip turn** on the toolbar's second row.
+## End or skip a turn
+In combat, use **End turn** or **Skip turn** on the toolbar.
 
 ## Party wipe
-Instead of the defeat screen, the game pauses on the map and you decide what happens.
+If the whole party goes down, the game pauses instead of showing "game over", and you decide what happens.
 
-## DM cues pause the game
-A Lore Area whose text ends in ` - **DM**` is a DM cue. When the party walks onto one, every PC pauses. **Your** banner names the cue (for example `Campfires - **DM**`); players see `Somethings Up... - **DM**` (editable in Settings). See [[Building campaigns for the mod|DM-Building-Campaigns]].
+## DM cues
+A DM cue is a hidden spot you place in your campaign with the Dungeon Maker. When the party walks onto one, the game pauses for everyone so you can describe what happens.
+- **You** see the cue's name, for example "Campfires - DM".
+- **Players** see "Somethings Up... - DM" (you can change the first part in Settings).
 
-## Combat log file
-Only the DM's PC writes it: `Mods\SolastaDMMod\Logs\CombatLog_<campaign>_<playthrough>.txt`.
-- One file per playthrough, kept across game sessions.
-- Every line is stamped with the game time. Lore shown (including DM cues) is logged; save and load lines aren't.
-- **One timeline:** if you load an earlier save, every line after that point is removed.
-- A `===== Session started ... =====` line, with the real date, starts each game launch, and a `Session ended` line is written when Solasta quits (no line after a crash).
+How to set them up: [[Building campaigns for the mod|DM-Building-Campaigns]].
+
+## The combat log file
+Your PC saves a running record of the adventure as a text file, so you can look back at what happened:
+- **Where:** in the game folder, `Mods\SolastaDMMod\Logs\`, one file per adventure (playthrough).
+- **What:** every combat log line and every lore text shown, each stamped with the game's date and time.
+- **Session lines:** each time you start the game, the file notes the real-world date and time, so you can see how long a campaign took. It also notes when you quit (not after a crash).
+- **Loading an older save** removes everything after that point, so the file always tells one story.
 
 ## Bigger exits
-Exit, Exit (Multiple) and Exit to Campaign Map areas are widened to at least 6 x 6 squares, since an exit only fires when the whole party stands in it.
+To leave an area, the whole party has to stand in the exit zone. The DM Mod makes exit zones at least 6 x 6 squares so everyone fits.
 
-## Debug log
-`Mods\SolastaDMMod\Logs\DmMod.log` keeps the mod's own log across game sessions. It moves to `DmMod.old.log` past 2 MB.
+## Troubleshooting log
+If something goes wrong, the mod writes details to `Mods\SolastaDMMod\Logs\DmMod.log`. Send this file along with any bug report.

@@ -1,26 +1,26 @@
 # DM: Toolbar and hotkeys
 
-## Toolbar
+## The DM toolbar
 
-Shows on the host's screen whenever you're on a map. You can move and resize it.
+The toolbar appears on your screen whenever you're on a map. You can drag it around and resize it.
 
 | Button | What it does |
 |---|---|
 | **DM menu** | Opens the DM menu. See [DM menu tabs](DM-Menu-Tabs) |
-| **Control** | Take over monsters by clicking them |
-| **Fog** | See-through fog on your screen only |
-| **Pause / Resume** | Pause or resume the game for everyone |
+| **Control** | Lets you take over a monster by clicking it |
+| **Fog** | Lets you see through the fog of war (only on your screen) |
+| **Pause / Resume** | Pauses or resumes the game for everyone |
 
-In combat a second row adds **End turn** and **Skip turn** (a skipped turn is marked in the turn order).
+During combat a second row appears with **End turn** (ends the current turn) and **Skip turn** (skips it; the turn order marks it as skipped).
 
-Clicks on the toolbar, the DM menu and the rest panels never reach the game.
+Clicking on the toolbar or the DM menu never clicks through to the game behind it.
 
-## Hotkeys
+## Keyboard shortcuts
 
 | Keys | What it does |
 |---|---|
 | **Ctrl+Shift+H** | Pause / unpause |
 | **Ctrl+Shift+U** | Open the DM menu |
-| **Esc** | Cancels the DM tool in use first (for example placing a monster) before the game's own Esc |
+| **Esc** | Cancels the DM tool you're using (for example, placing a monster) before doing anything else |
 
-Typing in DM menu text boxes doesn't trigger game hotkeys.
+While you're typing in a DM menu search box, your keys don't trigger game shortcuts.

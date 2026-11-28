@@ -1,6 +1,6 @@
 # Developer: Source files
 
-One file per feature in `SolastaDMMod/`. Each file starts with a plain-English header; that header is the authority, and this page is only a map.
+Each feature lives in its own file in the `SolastaDMMod` folder. This page is a quick map; the comment at the top of each file has the details.
 
 ## Core
 | File | What it does |
@@ -32,7 +32,7 @@ One file per feature in `SolastaDMMod/`. Each file starts with a plain-English h
 | `DmPause.cs` | Pause / resume for everyone |
 | `DmClientLock.cs` | Limits players' keys while paused |
 | `DmFog.cs` | DM-only see-through fog and unseen / hidden tags |
-| `DmSpawn.cs` | Synced monster spawning (avoids UB's desync) |
+| `DmSpawn.cs` | Synced monster spawning (avoids a desync in Unfinished Business's own spawning) |
 | `DmSideline.cs` | Sideline / bring back absent players' heroes |
 | `DmSpellTool.cs` | Cast any spell from an invisible caster |
 | `DmCastAs.cs` | A chosen creature really casts the spell |

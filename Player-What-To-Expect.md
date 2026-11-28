@@ -1,31 +1,33 @@
 # Player: What to expect
 
+Playing with a live DM feels a bit like a tabletop game. The DM can step in at any time to describe what's happening, add surprises, or make a call. Here's what you'll notice.
+
 ## The DM can pause the game
 
-- When the DM pauses, the current action finishes, then nobody can act until the DM unpauses.
-- While paused, your clicks are ignored and only these keys work: **Esc**, **I** (inventory), **M** (map), **J** (journal), and the camera keys.
+- When the DM pauses, whatever is happening finishes, then everything stops until the DM unpauses.
+- While the game is paused you can still look around: **Esc** (menu), **I** (inventory), **M** (map), **J** (journal) and the camera controls all work. Other clicks and keys are ignored.
 
-## "Somethings Up... - **DM**"
+## "Somethings Up... - DM"
 
-Campaigns built for the mod have hidden **DM cue** spots. When the party walks onto one, the game pauses and you see a banner like **Somethings Up... - DM**. The DM then describes what happens. This is normal; wait for the DM.
+Sometimes the game pauses on its own and shows a banner saying **Somethings Up... - DM**. That means the party has walked into a spot the DM set up in advance. Wait a moment; the DM will describe what's going on.
 
-## DM rolls
+## The DM can roll for you
 
-The DM can roll checks and saving throws for your heroes. If it's a secret roll you'll only see **"DM - Rolling..."**. See [[The PC Menu|Player-PC-Menu]].
+The DM can ask you to make a roll, or roll for your hero in secret. A secret roll only shows **"DM - Rolling..."**. See [[The PC Menu|Player-PC-Menu]].
 
-## Things the DM can do that you'll notice
+## Things that might happen
 
-- Monsters appear (spawned by the DM).
-- Spells and traps go off with no visible caster.
-- Items show up in your inventory or on the ground, or disappear.
-- The party gets moved somewhere else on the map.
-- Time jumps forward (the clock in your PC Menu changes).
-- In combat, a turn can be ended or skipped by the DM.
+- Monsters appear out of nowhere: the DM brought them in.
+- A spell or a trap goes off and you can't see who did it.
+- Items appear in your inventory or on the ground, or go missing.
+- Your party is moved to another spot on the map.
+- Time jumps ahead (watch the clock in your PC Menu).
+- In combat, the DM may end or skip a turn.
 
-## Exits are bigger
+## Leaving an area
 
-An exit only fires when the **whole party** stands in its area. The DM Mod makes exit areas at least 6 x 6 squares so a full party fits.
+To leave an area, **everyone in the party** has to stand in the exit zone together. The DM Mod makes exit zones bigger than normal so a full party fits.
 
-## If the party is wiped out
+## If everyone goes down
 
-Instead of the defeat screen, the game pauses and the DM decides what happens.
+Instead of the usual "game over" screen, the game pauses and the DM decides what happens next.

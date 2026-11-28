@@ -1,21 +1,22 @@
 # Developer: Building and installing
 
+## What you need
+- *Solasta: Crown of the Magister* with **all DLCs** (Primal Calling, Lost Valley, Palace of Ice, Inner Strength). The mod is only built and tested that way.
+- **Unity Mod Manager 0.24.0 to 0.27.10** installed for Solasta. Newer versions aren't supported.
+- **Unfinished Business** (tested with 1.5.97.127).
+- **Visual Studio 2022**, or the .NET SDK for command-line builds.
+
 ## Build
-- Open `SolastaDMMod.sln` in **Visual Studio 2022** and build, or run `dotnet build` on the solution.
-- The game folder path is set in `SolastaDMMod.csproj`. The build installs into `<Solasta>\Mods\SolastaDMMod\`.
-- The build needs the game's DLLs and NuGet packages (Harmony and others).
+1. Open `SolastaDMMod.csproj` and check the game folder path points to your Solasta install. The project references the game's own DLLs from there.
+2. Open `SolastaDMMod.sln` in Visual Studio 2022 and build, or run `dotnet build` in the solution folder. NuGet restores the packages it needs.
+3. The build copies the mod into `<Solasta folder>\Mods\SolastaDMMod\`.
 
-## Install on every PC
-1. Raise `Version` in `Info.json` for every build.
-2. Copy the `SolastaDMMod` mod folder (DLL + `Info.json`) to the `Mods` folder on the DM's PC **and** every player's PC.
-3. Restart the game (a full restart, not a reload).
-4. Check that the version matches everywhere. Mismatched builds can desync.
+## Release a new version
+1. Raise `Version` in `Info.json`.
+2. Build.
+3. Install the new `SolastaDMMod.dll` and `Info.json` on **every** PC that will play: the DM's and all players'. (DMs: see [[Sharing the mod with players|DM-Sharing-the-Mod]].)
+4. Restart the game fully on each PC. Mismatched versions between PCs can desync the game.
 
-## Requirements
-- **All Solasta DLCs** (Primal Calling, Lost Valley, Palace of Ice, Inner Strength). Built and tested only with every DLC installed.
-- **Unity Mod Manager 0.24.0 to 0.27.10.** Don't move to a newer Unity Mod Manager; the mod is pinned at 0.27.10 or older.
-- **Unfinished Business** (tested 1.5.97.127).
-
-## Commits
-- Author name **Pyrae** with the GitHub no-reply email, so no real name ends up in the history.
-- Commit messages start with the version, for example `v0.23.4 time, DM cue auto-pause, combat log file`.
+## Commit messages
+Start with the version number, then a short summary, for example:
+`v0.23.4 time, DM cue auto-pause, combat log file`

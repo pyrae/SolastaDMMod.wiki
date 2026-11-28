@@ -1,35 +1,41 @@
 # DM: Getting started
 
-## Install
+As the DM you host the game. Your players join, and you get a set of tools to run the session live: pause the game, add monsters, cast spells, hand out items, roll for the heroes, move time forward and more. Everything you do shows up on every player's screen at the same moment.
 
-1. Have **all of Solasta's DLCs** installed (Primal Calling, Lost Valley, Palace of Ice, Inner Strength; the *Lightbringers Edition* has them all), and make sure your players do too. The mod was only built and tested that way.
-2. Install **Unity Mod Manager 0.24.0 to 0.27.10**. Don't install a newer one; the DM Mod needs 0.27.10 or older.
-3. Install **Unfinished Business** (tested with 1.5.97.127).
-4. Copy the `SolastaDMMod` folder into `<Solasta folder>\Mods\SolastaDMMod\`.
-5. Give every player the **same** version. See [[Sharing the mod with players|DM-Sharing-the-Mod]].
+## Set up your PC
 
-After every new build: copy it to your PC **and** every player's PC, then restart the game. A reload inside the game isn't enough.
+1. **Have all of Solasta's DLCs installed:** Primal Calling, Lost Valley, Palace of Ice and Inner Strength. (The *Lightbringers Edition* on Steam includes them all.) Your players need them too. The DM Mod has only been tested with every DLC installed.
+2. **Install Unity Mod Manager**, version **0.24.0 to 0.27.10**, from [Nexus Mods](https://www.nexusmods.com/site/mods/21). Newer versions don't work with the DM Mod.
+3. **Install Unfinished Business** (tested with version 1.5.97.127).
+4. **Install the DM Mod:** put the `SolastaDMMod` folder into your game's `Mods` folder. (To find the game folder in Steam: right-click *Solasta* → **Manage** → **Browse local files**.)
+5. **Get your players set up** with the exact same version. See [[Sharing the mod with players|DM-Sharing-the-Mod]].
+
+**After every update:** install the new version on your PC, send it to your players, and have everyone restart the game completely. Reloading a save isn't enough.
 
 ## Run a session
 
-1. **Host** the multiplayer room. The host is the DM.
-2. Load your campaign or a save.
-3. Players join.
-4. On a map, the **DM toolbar** appears: DM menu | Control | Fog | Pause/Resume. See [[Toolbar and hotkeys|DM-Toolbar-and-Hotkeys]].
-5. **Sideline your own heroes.** Open the DM menu → **Party** tab and sideline the heroes your PC brought, so they stay out of play. The camera then follows the players' party.
+1. **Host** a multiplayer game. Whoever hosts is the DM.
+2. **Load** your campaign or a save.
+3. **Let your players join.**
+4. Once you're on a map, the **DM toolbar** appears with **DM menu**, **Control**, **Fog** and **Pause/Resume**. See [[Toolbar and hotkeys|DM-Toolbar-and-Hotkeys]].
+5. **Sideline your placeholder character.** The game makes you, as the DM, bring at least one character. It only stands in for you, so open the DM menu, go to the **Party** tab and sideline it (take it out of play). The camera then follows the players' party.
 
-Rules to know:
-- Only the DM can save.
-- If the DM leaves, players go back to the main menu.
-- DM tools work in **multiplayer only**. To test them alone you need a second PC joining.
+Good to know:
+- **Only you can save** the game.
+- **If you leave, the session ends** and players go back to the main menu.
+- **The DM tools only work in multiplayer.** To try them out on your own, you need a second PC to join your game.
 
-## A second monitor (optional)
+## Using a second monitor (optional)
 
-In the DM menu's **Settings** tab: turn on "use second monitor", pick the monitor, then click **Turn on** (once per session). The toolbar, DM menu and a copy of the combat log move to the second monitor; map markers and banners stay on the main screen.
+If you have two screens, you can move your DM tools off the game screen:
+1. Open the DM menu and go to the **Settings** tab.
+2. Turn on the second monitor, pick which monitor to use, then click **Turn on**. (You do this once per session.)
 
-## Where to go next
+The toolbar, the DM menu and a copy of the combat log move to your second screen. The map and banners stay on the main screen.
 
-- [[DM menu tabs|DM-Menu-Tabs]]: spawning, spells, traps, items, rolls, time, travel
-- [[Always-on tools|DM-Always-On-Tools]]: pause, fog view, zoom, surprise, DM cues, combat log
-- [[Travel and voting|DM-Travel-and-Voting]]
-- [[Building campaigns for the mod|DM-Building-Campaigns]]
+## Where next
+
+- [[DM menu tabs|DM-Menu-Tabs]]: everything in the DM menu
+- [[Always-on tools|DM-Always-On-Tools]]: pause, fog view, zoom, surprise, DM cues, the combat log
+- [[Travel and voting|DM-Travel-and-Voting]]: road encounters and the players' votes
+- [[Building campaigns for the mod|DM-Building-Campaigns]]: tips for the Dungeon Maker

@@ -1,23 +1,26 @@
 # Player: Voting
 
-In a DM game the players don't make some group decisions directly. You **vote**, and the DM sees the counts and decides. The DM never votes.
+In a normal Solasta game, any player can choose where the party travels or when it rests. With a live DM, you **vote** instead, and the DM makes the final call. The DM can see how everyone voted.
 
-**How to vote:** left-click a choice to vote, right-click it to take your vote back.
+**To vote:** left-click your choice. **To take your vote back:** right-click it.
 
-## Where to travel (campaign map)
+## Choosing where to travel
 
-- Left-click a place on the campaign map. **Your own** travel window opens with the route, pace, and travel time. You can look at several places.
-- Click **Travel** in that window to vote for that place **and** that pace together.
-- Map markers show how many votes each place has, and the travel window lists the votes under the pace list.
-- Right-click the marker to take your vote back.
-- Votes clear when the party travels.
+On the campaign map (the big overland map):
+1. Left-click a place you'd like to go. A travel window opens **on your screen only**, showing the route, the travel pace and how long the trip takes. Feel free to look at several places.
+2. Pick a pace and click **Travel** in that window. That's your vote: the place and the pace together.
+3. Each place on the map shows how many votes it has, and the travel window lists everyone's votes.
+4. Changed your mind? Right-click the place to take your vote back.
+
+When the party sets off, all trip votes are cleared.
 
 ## Encounters on the road
 
-When the travel encounter window comes up, the **Fight / Ambush / Avoid / Proceed** buttons are votes. The DM picks what happens.
+Sometimes the party runs into something while traveling. A window appears with **Fight**, **Ambush**, **Avoid** and **Proceed**. Click the one you want; it counts as a vote, and the DM decides what happens.
 
 ## Resting
 
-- Rest buttons are votes. You can't start a rest yourself.
-- For a **long rest** you use a bed or campfire in the location, and that counts as a long-rest vote. If the game says you rested too recently and offers to wait for a new day, saying **Yes** is also a vote.
-- Closing the rest window or walking away from the bed takes your vote back.
+- The rest buttons count as votes. You can't start a rest on your own.
+- **Long rests** need a bed or a campfire in the area. Using one counts as your vote for a long rest.
+- If the game says you rested too recently and offers to wait until the next day, clicking **Yes** is also a vote.
+- If you close the rest window or walk away from the bed, your vote is taken back.

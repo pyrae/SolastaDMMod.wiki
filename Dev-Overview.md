@@ -1,25 +1,38 @@
 # Developer: Overview
 
-## What it is
-A C# mod for *Solasta: Crown of the Magister*, loaded by **Unity Mod Manager** (0.24.0 to 0.27.10) and patching the game with **Harmony**. It needs **Unfinished Business** (UB) and loads after it (`Info.json`: `Requirements` and `LoadAfter` = `SolastaUnfinishedBusiness`). Entry point: `SolastaDMMod.Main.Load`.
+The Solasta DM Mod is a C# mod for *Solasta: Crown of the Magister*. It lets the host of a multiplayer game act as a live Dungeon Master, with tools that stay in sync on every player's PC.
 
-Source: the `SolastaDMMod` folder in this repo, built from `SolastaDMMod.sln`. **One `.cs` file per feature**, and each file has a plain-English header. Read it before changing anything. See [[Source files|Dev-Source-Files]].
+## How it's built
+- **Loaded by Unity Mod Manager** (supported versions 0.24.0 to 0.27.10). Entry point: `SolastaDMMod.Main.Load`.
+- **Changes the game with Harmony patches**: small hooks that run before or after the game's own methods.
+- **Depends on Unfinished Business**, a large community mod. The DM Mod loads after it (see `Requirements` and `LoadAfter` in `Info.json`).
+- **Uses the game's own multiplayer layer** (Photon) for its network messages.
 
-## Design rules
-- **Host = DM.** The PC that hosted the room is the DM for the session (`DmSession`). If the DM leaves, players go back to the main menu; there's no hand-over. Only the DM can save.
-- **Every DM command is synced** as a timed command, so every PC runs it on the same game tick. This is the game's own pattern (`DmNetwork`, Photon events). Commands have numbered IDs (for example Vote = 27, TimeSkip = 33, CueBanner = 34).
-- **Shared randomness:** rolls use the game's shared random number generator, so a roll command has to run on every PC in the same tick.
-- **Nothing names the DM** to players (spell "hit by X" lines, traps).
-- **DM tools are multiplayer-only.** Test them hosted with a second PC joining, never in single player.
-- **Visual-only changes** (for example the DM's fog view) happen on one PC only and can't desync.
+## Code layout
+Everything lives in the `SolastaDMMod` project, built from `SolastaDMMod.sln`. **Each feature has its own `.cs` file**, and each file starts with a plain-English comment explaining what the feature does and how. Read that comment before changing a file. The [[Source files|Dev-Source-Files]] page lists them all.
 
-## Working method
-- **Check the game first.** Before guessing at game behavior, read the decompiled game code, UB, and the [[game behavior notes|Dev-Game-Notes]].
-- A finding is "a cause I found" until a test confirms it. After two failed guesses, stop guessing: log the thing directly or compare with a version that worked.
-- Group several items into one build and test round. Every test list says what changed and why.
-- Each build bumps the version in `Info.json`. Copy it to **every** PC and restart the game.
-- Comments, notes and commits name the author as **Pyrae** (or "the DM"), never a real name.
+## Design principles
 
-## Logs
-- `Mods\SolastaDMMod\Logs\DmMod.log`: the mod's own log, kept across game sessions (UMM's `Log.txt` and Unity's `Player.log` start over at every game start).
-- `Logs\CombatLog_<campaign>_<playthrough>.txt`: the DM's combat log file (DM's PC only).
+### The host is the DM
+The PC that hosts the multiplayer room is the DM for that session (`DmSession`). Only the DM can save. If the DM leaves, everyone returns to the main menu; there's no hand-over to another player.
+
+### Every DM action is synced
+A DM action (spawning a monster, casting a spell, a roll) is sent to all PCs as a command scheduled for a specific game tick, so every PC runs it at the same moment. This mirrors how the game syncs its own actions (`DmNetwork`). Each command type has a numbered ID.
+
+Dice rolls use the game's shared random number generator. That's why a roll must run on every PC in the same tick: if one PC rolled on its own, the PCs would drift apart.
+
+### Screen-only features stay local
+Features that only change what the DM sees (fog view, extra zoom, the second monitor) run on the DM's PC alone. They can't cause a desync.
+
+### Players never see who did it
+Spells and traps the DM triggers don't name the DM.
+
+## Testing
+- The DM tools only work in multiplayer, so testing needs **two PCs**: one hosting as DM, one joining as a player.
+- Install the **same build on both PCs** and restart the game fully after each install.
+- Logs to check:
+  - `Mods\SolastaDMMod\Logs\DmMod.log`: the mod's own log, kept across game launches. (Unity Mod Manager's `Log.txt` and Unity's `Player.log` start fresh every launch.)
+  - `Mods\SolastaDMMod\Logs\CombatLog_<campaign>_<playthrough>.txt`: the DM's combat log file (DM's PC only).
+
+## Before you change game behavior
+Check how the game itself does it first: the decompiled game code, Unfinished Business's source, and the [[game behavior notes|Dev-Game-Notes]]. Solasta often has an existing method or pattern you can hook instead of rebuilding it.

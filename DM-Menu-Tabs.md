@@ -1,52 +1,56 @@
 # DM: DM menu tabs
 
-Open with the **DM menu** button or **Ctrl+Shift+U**. Lists show as buttons; **Reset** returns the filters to their starting values and clears the search.
+Open the DM menu with the **DM menu** button on the toolbar or **Ctrl+Shift+U**. Most lists have a search box and filters; **Reset** clears them.
 
-## Spawn mobs
-Any monster in the game or the campaign. Search, filter by challenge rating and type, choose how many and a surprise setting, then click on the map to place them. Synced to every PC.
+## Spawn mobs: add monsters
+1. Find a monster: search by name, or filter by challenge rating or type. The list includes every monster in the game plus any custom monsters in your campaign.
+2. Choose how many, and whether they start the fight surprised.
+3. Click on the map to place them.
 
-## Party
-Sideline heroes (they move to the inactive party list and are "removed from the game"), and bring them back later. Use it for:
-- **Your own heroes as DM:** sideline them at the start of each session so they stay out of play.
-- **An absent player's heroes.**
+## Party: sideline heroes
+"Sidelining" takes heroes out of play without deleting them. They move to the inactive party list and are removed from the map until you bring them back. Use it for:
+- **Your DM placeholder character** at the start of every session. The game makes the DM bring at least one character; it only stands in for you.
+- **A player who couldn't make it** to tonight's session.
 
 ## Cast spell
-- Cast any spell on anyone from an invisible caster: traps, healing, raise dead, and so on.
-- **Cast as:** a creature you pick really casts it, with its animation, clouds and concentration.
+- Cast any spell on anyone, with no visible caster. Handy for traps, healing, or bringing someone back from the dead.
+- **Cast as:** pick a creature to cast the spell instead. It really casts it, with the animation, spell effects and concentration.
 
 ## Traps
-Set off the Dungeon Maker's trap effects at a spot: Fire Burst, Lightning, Spikes, Collapsing Roof, Poison Cloud, Death Glyph, Disturbing Runes.
+Set off a trap effect at a spot you click: Fire Burst, Lightning, Spikes, Collapsing Roof, Poison Cloud, Death Glyph or Disturbing Runes.
 
 ## Teleport
-Move picked characters, or the whole party in formation, within the map. Works in combat too.
+Move chosen characters, or the whole party in formation, to another spot on the same map. Works during combat too.
 
 ## Control
-Take over monsters by clicking them. Their AI stops and you move and act for them. **Hide / unhide** monsters using the game's own stealth.
+- Click a monster to take it over. It stops acting on its own, and you move it and choose its actions.
+- **Hide / unhide** monsters, using the game's own stealth rules.
 
 ## Items
-- **Give:** to a hero or onto the ground, identified or not.
-- **Take:** destroy it, drop it, or move it to another hero.
+- **Give** an item to a hero or drop it on the ground, identified or unidentified.
+- **Take** an item away: destroy it, drop it on the ground, or move it to another hero.
 
 ## Rolls
-Roll for the **active** party heroes (sidelined heroes aren't listed).
-- **Checks and saves:** pick the ability, skill, DC, Normal / Advantage / Disadvantage, and who rolls (everyone or chosen heroes).
-- **Against** (saves only): magic (any school or a specific one), a condition (charmed, frightened, poisoned and so on) or a damage type, so that racial and item bonuses apply correctly (for example Gnome Cunning only against magic).
-- **Roll now:** only you see the result; players see "DM - Rolling...". **Send to players:** they roll it themselves.
-- **Favorites:** save up to 5 roll setups with ☆, then use **Roll now** or **Send to players** from the list.
-- **Dice roller:** plain dice; advantage and disadvantage work on every die.
+Roll ability checks and saving throws for the heroes in play.
+- Choose the ability and skill, the DC (difficulty), and Normal, Advantage or Disadvantage.
+- Choose who rolls: everyone, or just the heroes you pick.
+- **Against** (saving throws only): say what the save is against, such as magic, a condition like poison or fear, or a damage type. The game then applies the right racial and item bonuses automatically.
+- **Roll now** rolls in secret: only you see the result, and players see "DM - Rolling...". **Send to players** has the players roll it themselves.
+- **Favorites:** click ☆ to save up to 5 rolls you use often.
+- **Dice roller:** roll any dice, with advantage or disadvantage if you like.
 
 ## Time
-- Steppers for **Days / Hours / Minutes**, then **Advance time**. **Clear** resets them.
-- **Skip to dawn** (8 AM) and **Skip to night**.
-- Greyed out during a fight; time doesn't move in combat.
-- Every change shows as a combat log line and a top-of-screen message. Players see the clock in their PC Menu.
+- Move the clock forward by days, hours and minutes, then click **Advance time**.
+- **Skip to dawn** (8 AM) or **Skip to night**.
+- You can't change the time during a fight.
+- Everyone sees a message when time moves, and players see the clock in their PC Menu.
 
 ## Travel
-Travel encounters on the campaign map. See [[Travel and voting|DM-Travel-and-Voting]].
+Encounters while the party travels on the campaign map. See [[Travel and voting|DM-Travel-and-Voting]].
 
 ## Settings (always the last tab)
-- Message look (size and opacity) for your screen.
-- Fog view strength (0 = clear).
-- Second monitor.
-- The players' DM cue banner text (the part before ` - **DM**`; default "Somethings Up...").
-- **Export lists:** all monsters, spells and items to CSV files in the mod's `Export\` folder.
+- How messages look on your screen (size and transparency).
+- How see-through the fog is in Fog view (0 = fully clear).
+- Second monitor setup.
+- The banner text players see when a DM cue goes off (default "Somethings Up...").
+- **Export lists:** save lists of every monster, spell and item to spreadsheet (CSV) files in the mod's `Export` folder.

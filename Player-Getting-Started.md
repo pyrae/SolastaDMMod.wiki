@@ -1,30 +1,36 @@
 # Player: Getting started
 
-You're joining a game run by a live Dungeon Master (DM). The DM hosts; you join.
+Welcome! You're joining a game of *Solasta* run by a live Dungeon Master (DM). The DM hosts the game, and you join it like any other multiplayer game. This page gets you set up.
 
-## What you need installed
+## What you'll need
 
-1. *Solasta: Crown of the Magister* **with all of its DLCs** (Primal Calling, Lost Valley, Palace of Ice, Inner Strength; the *Lightbringers Edition* has them all). The mod was only built and tested that way.
-2. **Unity Mod Manager**, version 0.24.0 to 0.27.10 (not newer)
-3. **Unfinished Business** mod (the DM will tell you which version; tested with 1.5.97.127)
-4. **Solasta DM Mod**, the **same version as the DM's** (latest: 0.23.4)
+| What | What it is |
+|---|---|
+| ***Solasta: Crown of the Magister*** **with all of its DLCs** | The game itself, plus its four expansions: Primal Calling, Lost Valley, Palace of Ice and Inner Strength. The *Lightbringers Edition* on Steam includes all of them. The DM Mod has only been tested with every DLC installed. |
+| **Unity Mod Manager** (version 0.24.0 to 0.27.10) | A small program that loads mods into Solasta. Newer versions don't work, so use the version your DM tells you. |
+| **Unfinished Business** | A popular Solasta mod that the DM Mod is built on. Ask your DM which version to install. |
+| **Solasta DM Mod** | This mod. Your DM sends it to you as a zip file. |
 
-## Installing the DM Mod
+Download Unity Mod Manager from [Nexus Mods](https://www.nexusmods.com/site/mods/21) (pick a version from 0.24.0 to 0.27.10). Your DM can point you to Unfinished Business.
 
-1. Your DM sends you a zip with a `SolastaDMMod` folder inside.
-2. Find your game folder: in Steam, right-click Solasta → **Manage** → **Browse local files**.
-3. Extract the zip into the game's `Mods` folder, so you end up with `Mods\SolastaDMMod\SolastaDMMod.dll` and `Mods\SolastaDMMod\Info.json`.
-4. Start the game and check in Unity Mod Manager that both Unfinished Business and Solasta DM Mod are listed and turned on, and that the DM Mod version matches the DM's.
+## Install the DM Mod
 
-If your version doesn't match the DM's, things can go out of sync. When the DM sends a new zip, replace your two files with the new ones and restart the game.
+1. **Find your game folder.** In Steam, right-click *Solasta* in your library, then choose **Manage** → **Browse local files**. A folder window opens.
+2. **Open the `Mods` folder** inside it. If there's no `Mods` folder, check that Unity Mod Manager and Unfinished Business are installed for Solasta first.
+3. **Unzip the file from your DM** into the `Mods` folder. When you're done, you should have a folder called `SolastaDMMod` inside `Mods`, with two files in it: `SolastaDMMod.dll` and `Info.json`.
+4. **Start the game** and open Unity Mod Manager's window inside the game (usually **Ctrl+F10**). Check that both **Unfinished Business** and **Solasta DM Mod** are there and turned on.
+5. **Check the version number** next to Solasta DM Mod. It must match your DM's version exactly.
 
-## Joining
+### When your DM sends an update
+Replace the two files in your `SolastaDMMod` folder with the new ones, then restart the game. Different versions can make the game go out of sync, so always update before a session.
 
-1. The DM hosts a multiplayer room and loads the campaign or a save.
-2. You join the room from the multiplayer menu.
-3. Once the game starts, look for the **PC Menu** box. See [[The PC Menu|Player-PC-Menu]].
+## Join the game
+
+1. Your DM starts a multiplayer game.
+2. You join it from the game's multiplayer menu.
+3. Once you're in, look for the small **PC Menu** box on your screen. See [[The PC Menu|Player-PC-Menu]].
 
 ## Next
 
-- [[What to expect|Player-What-To-Expect]]: pauses, DM rolls, "Somethings Up..." banners
-- [[Voting|Player-Voting]]: how you choose where to travel, how to handle encounters, and when to rest
+- [[What to expect|Player-What-To-Expect]]: what's different about playing with a live DM
+- [[Voting|Player-Voting]]: how the group decides where to go, how to handle encounters and when to rest

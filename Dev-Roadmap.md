@@ -1,30 +1,31 @@
 # Developer: Roadmap
 
-## Next
-**Monster look changes** for Dungeon Maker custom monsters: visual only, and each custom monster has its own copy of the look, so it's safe per monster.
+## Up next: monster look changes
+Let the DM change how Dungeon Maker custom monsters look. This is visual only, and safe per monster because each custom monster has its own copy of its look data.
+
 | Change | Rough size |
 |---|---|
-| Scale (bigger / smaller model) | Small |
-| Particles (frost, glow, fire) | Medium |
-| Tint (recolor) | Medium, uncertain (only some monsters support it) |
+| Scale (bigger or smaller model) | Small |
+| Particle effects (frost, glow, fire) | Medium |
+| Tint (recolor) | Medium; only some creatures support it |
 | Humanoid NPC looks (race, sex, armor, helmet) | Medium to large |
 
-The grid size stays separate: a shrunk Huge monster still fills Huge squares.
+A monster's grid size stays separate: shrinking a Huge creature's model doesn't change the squares it takes up.
 
-## Parked: sooner
+## Ideas for soon
 - DM "force success" on a roll
-- Hide trapdoors until found
-- Split DM lore (players see the tag, the DM sees the details)
+- Hide trapdoors until they're found
+- Lore cues where players see a short tag and the DM sees full details
 - Paint difficult terrain
-- Listening / noise circles for the DM
-- Spawn menu extras (favorites, hide test entries)
+- Show the party's noise and stealth range to the DM
+- Spawn menu favorites; hide test entries
 - Widen party teleporters like exits
-- Contested checks and initiative rolls; rolls for monsters and NPCs
+- Contested checks, initiative rolls, rolls for monsters and NPCs
 - 3D dice for the plain dice rollers
 - Rolls for sidelined heroes
 
-## Parked: later
-- Cross-location exit and reachability check
-- Use the game's quest system
+## Ideas for later
+- A check that every area can be reached and left
+- Using the game's quest system
 - Custom crafting
-- A look at the Unity Mod Manager version limit
+- Support for newer Unity Mod Manager versions
