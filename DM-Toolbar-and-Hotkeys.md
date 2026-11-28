@@ -6,7 +6,7 @@ Shows on the host's screen whenever you're on a map. You can move and resize it.
 
 | Button | What it does |
 |---|---|
-| **DM menu** | Opens the DM menu. See [[DM menu tabs|DM-Menu-Tabs]] |
+| **DM menu** | Opens the DM menu. See [DM menu tabs](DM-Menu-Tabs) |
 | **Control** | Take over monsters by clicking them |
 | **Fog** | See-through fog on your screen only |
 | **Pause / Resume** | Pause or resume the game for everyone |

@@ -8,9 +8,9 @@ A Unity Mod Manager mod for *Solasta: Crown of the Magister* that lets one perso
 
 | I am... | Start here |
 |---|---|
-| **A player** joining a DM's game | [[Player: Getting started|Player-Getting-Started]] |
-| **A DM** who wants to run games with the mod | [[DM: Getting started|DM-Getting-Started]] |
-| **A developer** working on the mod's code | [[Developer: Overview|Dev-Overview]] |
+| **A player** joining a DM's game | [Player: Getting started](Player-Getting-Started) |
+| **A DM** who wants to run games with the mod | [DM: Getting started](DM-Getting-Started) |
+| **A developer** working on the mod's code | [Developer: Overview](Dev-Overview) |
 
 ## The basics in one minute
 
