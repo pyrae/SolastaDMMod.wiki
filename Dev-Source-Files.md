@@ -1,0 +1,54 @@
+# Developer: Source files
+
+One file per feature in `SolastaDMMod/`. Each file starts with a plain-English header; that header is the authority, and this page is only a map.
+
+## Core
+| File | What it does |
+|---|---|
+| `Main.cs` | Unity Mod Manager entry point (`Main.Load`), Harmony setup, logging to `DmMod.log`, quit hook |
+| `DmSession.cs` | Host = DM; DM leaving sends players to the main menu; only the DM saves |
+| `DmNetwork.cs` | Synced timed commands over Photon (every PC runs a command on the same tick) |
+| `DmSettings.cs` | DM settings (message look, fog strength, second monitor, cue banner text) |
+| `Info.json` | Mod ID, version, Unity Mod Manager version, Unfinished Business requirement |
+
+## Screen and input
+| File | What it does |
+|---|---|
+| `DmToolbar.cs` | Host toolbar (DM menu, Control, Fog, Pause; End / Skip turn in combat) |
+| `DmSpawnMenu.cs` | The DM menu window and its tabs; shared list rows, buttons and filters |
+| `DmMonitor.cs` | Second monitor (toolbar, DM menu, log copy); hover fix for the second monitor |
+| `DmLog.cs` | Copy of the combat log on the second monitor (game colors, hover details) |
+| `DmOverlay.cs` | Top-of-screen messages |
+| `DmTooltip.cs` | Hover text in the DM menu |
+| `DmKeys.cs` | Typing in DM boxes doesn't fire game keys |
+| `DmInput.cs` | Hotkeys and input handling |
+| `DmZoom.cs` | Extra zoom past the game's limit |
+| `DmCamera.cs` | Camera follows the party when the DM has no active heroes |
+| `DmPlayerMenu.cs` | Players' PC Menu (Rolls, Settings, clock) |
+
+## DM tools
+| File | What it does |
+|---|---|
+| `DmPause.cs` | Pause / resume for everyone |
+| `DmClientLock.cs` | Limits players' keys while paused |
+| `DmFog.cs` | DM-only see-through fog and unseen / hidden tags |
+| `DmSpawn.cs` | Synced monster spawning (avoids UB's desync) |
+| `DmSideline.cs` | Sideline / bring back absent players' heroes |
+| `DmSpellTool.cs` | Cast any spell from an invisible caster |
+| `DmCastAs.cs` | A chosen creature really casts the spell |
+| `DmTraps.cs` | Dungeon Maker trap effects at a spot |
+| `DmTeleport.cs` | Move characters or the party in formation |
+| `DmControl.cs` | Take over monsters |
+| `DmHide.cs` | Hide / unhide monsters with the game's stealth |
+| `DmItems.cs` | Give / take items |
+| `DmRolls.cs` | Rolls tab: checks, saves, "Against", favorites, dice roller |
+| `DmTime.cs` | Time tab, skip to dawn / night; DM cue auto-pause and banners (`DmCues`) |
+| `DmCombatLog.cs` | Combat log file, one timeline per playthrough, session lines |
+| `DmTravel.cs` | Travel tab: encounter roll, Fight now, fight maps, custom monsters |
+| `DmVote.cs` | Player votes: encounter window, trips, rests |
+| `DmSurprise.cs` | DM picks who is surprised |
+| `DmTurns.cs` | End turn / Skip turn |
+| `DmWipe.cs` | Party wipe pauses instead of the defeat screen |
+| `DmExits.cs` | Widens exits to at least 6 x 6 |
+| `DmSaveNames.cs` | Fills the campaign name into fight-map save headers (`campaign-names.txt`) |
+| `DmExport.cs` | Export monsters, spells and items to CSV |
