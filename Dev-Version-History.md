@@ -18,7 +18,7 @@ Newest first.
 - **Voting:** road encounters, trips (place and pace, from each player's own travel window), rests including "wait for a new day". DM gets a Rest votes panel and a Trip votes banner.
 - Exits widened to at least 6 x 6.
 - Saves made on battle maps now load in multiplayer.
-- DM menu tabs made consistent (filters, button-style lists, Reset clears the search).
+- Every DM menu list has the same search box, filters and Reset button.
 - Fixed: false hover highlights on the second monitor; frame rate drop with long lists on the second monitor.
 - The mod's log file (`DmMod.log`) now persists across game launches.
 
