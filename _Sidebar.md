@@ -2,6 +2,7 @@
 
 **Players**
 - [[Getting started|Player-Getting-Started]]
+- [[Sharing your character|Player-Sharing-Your-Character]]
 - [[The PC Menu|Player-PC-Menu]]
 - [[Voting|Player-Voting]]
 - [[What to expect|Player-What-To-Expect]]
@@ -9,6 +10,7 @@
 **DMs**
 - [[Getting started|DM-Getting-Started]]
 - [[Sharing the mod with players|DM-Sharing-the-Mod]]
+- [[Starting a campaign with your players' heroes|DM-Starting-a-Campaign]]
 - [[Toolbar and hotkeys|DM-Toolbar-and-Hotkeys]]
 - [[DM menu tabs|DM-Menu-Tabs]]
 - [[Always-on tools|DM-Always-On-Tools]]
