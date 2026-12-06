@@ -5,12 +5,12 @@ As the DM you host the game. Your players join, and you get a set of tools to ru
 ## Set up your PC
 
 1. **Have all of Solasta's DLCs installed:** Primal Calling, Lost Valley, Palace of Ice and Inner Strength. (The *Lightbringers Edition* on Steam includes them all.) Your players need them too. The DM Mod has only been tested with every DLC installed.
-2. **Install Unity Mod Manager**, version **0.24.0 to 0.27.10**, from [Nexus Mods](https://www.nexusmods.com/site/mods/21). Newer versions don't work with the DM Mod.
-3. **Install Unfinished Business** from its [releases page on GitHub](https://github.com/EnderWiggin/SolastaUnfinishedBusiness/releases) (tested with version 1.5.97.127).
-4. **Install the DM Mod:** put the `SolastaDMMod` folder into your game's `Mods` folder. (To find the game folder in Steam: right-click *Solasta* → **Manage** → **Browse local files**.)
-5. **Get your players set up** with the exact same version. See [[Sharing the mod with players|DM-Sharing-the-Mod]].
+2. **Install the mod with the same download your players use.** The Setup download installs Unity Mod Manager 0.27.10, Unfinished Business, the DM Mod and the Unfinished Business settings in one go. The steps are the same as for a player: see [[Player: Getting started|Player-Getting-Started]]. To get the downloads, see [[Sharing the mod with players|DM-Sharing-the-Mod]].
+3. **Get your players set up** with the exact same version. See [[Sharing the mod with players|DM-Sharing-the-Mod]].
 
-**After every update:** install the new version on your PC, send it to your players, and have everyone restart the game completely. Reloading a save isn't enough.
+If you'd rather install the parts yourself: Unity Mod Manager **0.24.0 to 0.27.10** from [Nexus Mods](https://www.nexusmods.com/site/mods/21) (newer versions don't work with the DM Mod), and Unfinished Business from its [releases page on GitHub](https://github.com/EnderWiggin/SolastaUnfinishedBusiness/releases) (tested with version 1.5.97.127). Then follow `MANUAL INSTALL.txt` in the Manual-Install download from step 4.
+
+**After every update:** install the new version on your PC, send the new download to your players, and have everyone restart the game completely. Reloading a save isn't enough.
 
 ## Run a session
 

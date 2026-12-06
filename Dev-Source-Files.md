@@ -52,3 +52,12 @@ Each feature lives in its own file in the `SolastaDMMod` folder. This page is a 
 | `DmExits.cs` | Widens exits to at least 6 x 6 |
 | `DmSaveNames.cs` | Fills the campaign name into fight-map save headers (`campaign-names.txt`) |
 | `DmExport.cs` | Export monsters, spells and items to CSV |
+
+## Player downloads (`package` folder)
+| File | What it does |
+|---|---|
+| `build-package.ps1` | Builds the Setup and Manual-Install downloads (see [Building and installing](Dev-Building-and-Installing)) |
+| `setup\SolastaDMMod.iss` | The Setup wizard and uninstaller (Inno Setup 7 script; all logic in its `[Code]` section) |
+| `START HERE.txt` | Read-me inside the Setup download |
+| `MANUAL INSTALL.txt` | Step-by-step guide inside the Manual-Install download |
+| `CREDITS.txt`, `LICENSES\` | Credits and the MIT licenses of Unity Mod Manager and Unfinished Business, shipped in both downloads |
