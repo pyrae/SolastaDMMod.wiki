@@ -12,13 +12,38 @@ A Unity Mod Manager mod for *Solasta: Crown of the Magister* that lets one perso
 | **A DM** who wants to run games with the mod | [DM: Getting started](DM-Getting-Started) |
 | **A developer** working on the mod's code | [Developer: Overview](Dev-Overview) |
 
-## The basics in one minute
+## Summary of features
 
+### DM
+- **Spawn mobs:** bring in any monster, mid-fight or as an ambush, in plain sight or sneaking.
+- **Edit Spawn:** change a monster's size, color and effects, or save it as a new monster with your own stats.
+- **Party:** sideline heroes whose players are away, and your own DM placeholder.
+- **Cast spell:** cast any spell with no visible caster, or have any creature cast it.
+- **Traps:** set off a trap effect anywhere.
+- **Teleport:** move characters or the whole party, on the map or to another map.
+- **Control:** play monsters yourself, and make them hostile, neutral, wary or party companions.
+- **Items:** give and take items and coins.
+- **Rolls:** roll checks and saves for the heroes, in secret or openly, or send them to players.
+- **Time:** move the clock forward.
+- **Notes/Marks:** put notes and colored marks on the map, for you or for the players.
+- **Travel:** run road encounters on the campaign map, with the players voting.
+- **Pause:** stop the game for everyone while you describe what happens.
+- **Fog view:** see through the fog of war on your screen only, or reset the fog so the whole map is unexplored again for everyone.
+- **Surprise choice:** when monsters spot the party, decide who is surprised, let the game decide, or stop the fight before it starts.
+- **DM cues:** hidden spots in your campaign that pause the game when the party reaches them.
+- **Combat log file:** a running record of the adventure, saved as a text file on your PC.
+
+### PC (players)
+- **Rolls** (PC Menu): roll when the DM asks for a check or saving throw, plus a dice roller for any dice.
+- **Notes/Marks** (PC Menu): put your own notes (just for you, or for all players) and colored marks on the map.
+- **Game clock** (PC Menu): see the time in the game world.
+- **Voting:** vote on where to travel, how to handle road encounters, and when to rest; the DM makes the final call.
+
+## Some Special Rules...
 - **The host is the DM.** Whoever hosts the multiplayer room is the DM for that session. Only the DM can save. If the DM leaves, everyone goes back to the main menu.
 - **The DM sidelines a placeholder character.** The game makes the DM bring at least one character into the game. It's only a placeholder for the DM, so the DM sidelines it (takes it out of play) in the DM menu's **Party** tab. See [DM: Getting started](DM-Getting-Started).
 - **Everyone needs the mod.** The DM and every player need the same version of the DM Mod, plus all of Solasta's DLCs, Unity Mod Manager **0.24.0 to 0.27.10** and the Unfinished Business mod (see Requirements below). One download, with a Setup wizard, installs all of the mods. See [Player: Getting started](Player-Getting-Started).
 - **DM tools are multiplayer only.**
-- **Nothing names the DM.** When the DM casts a spell or sets off a trap, players don't see who did it.
 
 ## Requirements
 

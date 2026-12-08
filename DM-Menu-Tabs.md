@@ -114,6 +114,7 @@ On the campaign map: turn random encounters on or off, start a fight whenever yo
 ## Settings
 - How messages look on your screen (size and transparency).
 - How see-through the fog is in Fog view (0 = fully clear).
+- **Reset fog...:** makes the whole current map unexplored again for everyone (click twice to confirm). Handy when the party comes back to a place that has changed.
 - Second monitor setup.
 - The banner text players see when a DM cue goes off (default "Somethings Up...").
 - **Export lists:** save lists of every monster, spell and item to spreadsheet (CSV) files in the mod's `Export` folder, handy for planning.
