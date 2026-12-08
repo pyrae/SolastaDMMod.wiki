@@ -11,21 +11,19 @@ Each player needs only **one** of the two. `<version>` is the DM Mod's version n
 
 ## Get the downloads
 
-The downloads are on the **Releases** page of the DM Mod's GitHub repository:
-1. Open the repository on GitHub and click **Releases** (on the right side of the main page).
-2. Open the newest release. Its notes list the checksum of each download.
-3. Under **Assets**, download the two zips.
+The downloads are on the DM Mod's [Releases page](https://github.com/pyrae/SolastaDMMod/releases):
+1. Open the newest release. Its notes list the checksum of each download.
+2. Under **Assets**, download the zip you want: **Setup** (recommended) or **Manual-Install**.
 
-A release marked **Pre-release** is a test build. While the repository is private, only people invited to it can see the Releases page. Everyone else gets the downloads from you.
+A release marked **Pre-release** is a test build.
 
-## Send them to your players
+## Point your players to the release
 
-The downloads are about 100 MB each, too big for most email. Put them in a shared cloud folder (Google Drive, OneDrive, Dropbox or similar) and send your players the link.
-
-Tell your players:
+Send your players the link to the release you're using, and tell them:
 1. Which download to use: the **Setup** zip, unless they'd rather install by hand.
-2. The **checksum** of that zip, from the release notes, so they can check the file is genuine.
-3. To follow [[Player: Getting started|Player-Getting-Started]].
+2. To follow [[Player: Getting started|Player-Getting-Started]].
+
+Everyone must use the **same release as you**, not just whichever is newest. If a newer release comes out partway through a campaign, update together (see below).
 
 Windows will warn them about Setup ("Windows protected your PC") because it isn't digitally signed. That's expected: they click **More info**, then **Run anyway**. The player page explains it.
 
@@ -42,8 +40,8 @@ Before the first session, ask each player to start Solasta, press **Ctrl+F10** a
 ## When you update the mod
 
 1. **Install the new version** on your own PC.
-2. **Send the new download** the same way, with its checksum.
-3. **Players install it:** players who used Setup run the new Setup. Players who installed by hand follow the new guide, or, if only the DM Mod changed, replace the two files in their game's `Mods\SolastaDMMod` folder (`SolastaDMMod.dll` and `Info.json`).
+2. **Send your players the link** to the new release.
+3. **Players install it:** the easiest way is to run the new Setup. Players who installed by hand follow the new guide, or, if only the DM Mod changed, replace the two files in their game's `Mods\SolastaDMMod` folder (`SolastaDMMod.dll` and `Info.json`).
 4. **Everyone restarts the game completely.** Reloading a save isn't enough.
 5. **Check the versions** in Ctrl+F10 before you start. If they don't match, the game can go out of sync.
 

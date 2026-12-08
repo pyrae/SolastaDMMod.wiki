@@ -10,7 +10,7 @@ As the DM you host the game. Your players join, and you get a set of tools to ru
 
 If you'd rather install the parts yourself: Unity Mod Manager **0.24.0 to 0.27.10** from [Nexus Mods](https://www.nexusmods.com/site/mods/21) (newer versions don't work with the DM Mod), and Unfinished Business from its [releases page on GitHub](https://github.com/EnderWiggin/SolastaUnfinishedBusiness/releases) (tested with version 1.5.97.127). Then follow `MANUAL INSTALL.txt` in the Manual-Install download from step 4.
 
-**After every update:** install the new version on your PC, send the new download to your players, and have everyone restart the game completely. Reloading a save isn't enough.
+**After every update:** install the new version on your PC, send your players the link to the new release, and have everyone restart the game completely. Reloading a save isn't enough.
 
 ## Updating partway through a campaign
 

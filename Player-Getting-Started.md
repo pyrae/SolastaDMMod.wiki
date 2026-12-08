@@ -7,7 +7,7 @@ Welcome! You're joining a game of *Solasta* run by a live Dungeon Master (DM). T
 | What | What it is |
 |---|---|
 | ***Solasta: Crown of the Magister*** **with all of its DLCs** | The game itself, plus its four expansions: Primal Calling, Lost Valley, Palace of Ice and Inner Strength. The *Lightbringers Edition* on Steam includes all of them. The DM Mod has only been tested with every DLC installed. |
-| **The download from your DM** | Everything else comes in one download: **Unity Mod Manager** (a small program that loads mods into Solasta), **Unfinished Business** (a popular Solasta mod that the DM Mod is built on), the **DM Mod** itself, and the **DM's Unfinished Business settings**, so everyone plays with the same options. |
+| **The DM Mod download** | Everything else comes in one download: **Unity Mod Manager** (a small program that loads mods into Solasta), **Unfinished Business** (a popular Solasta mod that the DM Mod is built on), the **DM Mod** itself, and the **DM's Unfinished Business settings**, so everyone plays with the same options. |
 
 The mod comes as two downloads. You only need **one** of them:
 
@@ -16,7 +16,7 @@ The mod comes as two downloads. You only need **one** of them:
 | `SolastaDMMod-<version>-Setup.zip` | **Recommended.** A normal Windows Setup wizard does everything for you in a minute or two. |
 | `SolastaDMMod-<version>-Manual-Install.zip` | You'd rather install by hand. It has a step-by-step guide (about 15 minutes). |
 
-`<version>` is the DM Mod's version number, for example `0.25.2`. Your DM tells you where to download it.
+`<version>` is the DM Mod's version number, for example `0.25.2`. Download it from the DM Mod's [Releases page](https://github.com/pyrae/SolastaDMMod/releases). Use the release your DM is using: your DM Mod version must always match the DM's.
 
 ## Install with Setup (recommended)
 
@@ -64,17 +64,18 @@ If you already have the same version of Unity Mod Manager or Unfinished Business
 
 ## Checking the download (optional)
 
-Each download has a long code called a **checksum** (SHA-256). If even one byte of the file changes, the checksum changes. Your DM can give you the checksum of each zip. Inside each zip, `CHECKSUMS.txt` lists the checksum of every file in it.
+Each download has a long code called a **checksum** (SHA-256). If even one byte of the file changes, the checksum changes. The release notes on the Releases page list the checksum of each zip. Inside each zip, `CHECKSUMS.txt` lists the checksum of every file in it.
 
 1. Open the folder with the file in it. Hold **Shift**, right-click an empty spot and choose **Open PowerShell window here**. (Or click File Explorer's address bar, type `powershell` and press Enter.)
 2. Type this, using the file's real name, and press Enter:
    `Get-FileHash ".\SolastaDMMod-<version>-Setup.zip"`
-3. Compare the long **Hash** with the one your DM gave you. They must be exactly the same.
+3. Compare the long **Hash** with the one in the release notes. They must be exactly the same.
 
-## When your DM sends an update
+## When your DM updates the mod
 
-- **If you used Setup:** run the new download's Setup the same way. It replaces the DM Mod and leaves everything that's already right alone.
-- **If you installed by hand:** follow the new download's guide. Or, if your DM says only the DM Mod changed, just replace the two files in your game's `Mods\SolastaDMMod` folder (`SolastaDMMod.dll` and `Info.json`) with the new ones from its `files\SolastaDMMod` folder.
+Your DM Mod version must always match the DM's. When it changes, download the matching release, then:
+- **Easiest:** run the new download's Setup the same way. It replaces the DM Mod and leaves everything that's already right alone.
+- **By hand:** follow the new download's guide. Or, if your DM says only the DM Mod changed, just replace the two files in your game's `Mods\SolastaDMMod` folder (`SolastaDMMod.dll` and `Info.json`) with the new ones from its `files\SolastaDMMod` folder.
 
 Then **restart Solasta completely**, and check the version in **Ctrl+F10**. Different versions can make the game go out of sync, so always update before a session.
 
