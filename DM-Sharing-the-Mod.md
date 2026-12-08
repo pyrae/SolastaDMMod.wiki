@@ -7,7 +7,7 @@ Every player needs **exactly the same version** of the DM Mod as you. The mod co
 | `SolastaDMMod-<version>-Setup.zip` | **Recommended.** A Windows Setup wizard that installs Unity Mod Manager, Unfinished Business, the DM Mod and the DM's Unfinished Business settings. |
 | `SolastaDMMod-<version>-Manual-Install.zip` | The same parts as loose files, with a step-by-step guide (`MANUAL INSTALL.txt`) for players who'd rather install by hand. |
 
-Each player needs only **one** of the two. `<version>` is the DM Mod's version number, for example `0.23.4`.
+Each player needs only **one** of the two. `<version>` is the DM Mod's version number, for example `0.25.2`.
 
 ## Get the downloads
 

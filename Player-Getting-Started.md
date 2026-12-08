@@ -16,7 +16,7 @@ The mod comes as two downloads. You only need **one** of them:
 | `SolastaDMMod-<version>-Setup.zip` | **Recommended.** A normal Windows Setup wizard does everything for you in a minute or two. |
 | `SolastaDMMod-<version>-Manual-Install.zip` | You'd rather install by hand. It has a step-by-step guide (about 15 minutes). |
 
-`<version>` is the DM Mod's version number, for example `0.23.4`. Your DM tells you where to download it.
+`<version>` is the DM Mod's version number, for example `0.25.2`. Your DM tells you where to download it.
 
 ## Install with Setup (recommended)
 

@@ -2,7 +2,7 @@
 
 ## The DM toolbar
 
-The toolbar appears on your screen whenever you're on a map. You can drag it around and resize it.
+The toolbar appears on your screen whenever you're on a map. You can drag it around, and resize it with the big corner at its bottom right. The DM menu, the combat log copy and the players' PC Menu resize the same way.
 
 | Button | What it does |
 |---|---|
@@ -23,4 +23,4 @@ Clicking on the toolbar or the DM menu never clicks through to the game behind i
 | **Ctrl+Shift+U** | Open the DM menu |
 | **Esc** | Cancels the DM tool you're using (for example, placing a monster) before doing anything else |
 
-While you're typing in a DM menu search box, your keys don't trigger game shortcuts.
+While you're typing in any DM menu text box (a search box, a note, a monster's name), your keys don't trigger game shortcuts or move the camera. Click the map to go back to using the keys.

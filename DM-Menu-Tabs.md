@@ -2,16 +2,35 @@
 
 The DM menu is your toolbox for running the game live. Open it with the **DM menu** button on the toolbar or **Ctrl+Shift+U**. Everything you do here happens on every player's screen at the same moment, and nothing tells the players that it was you.
 
-Most lists have a search box and filters; **Reset** clears them.
+Most lists have a search box and filters; **Reset** clears them. Drag the big corner at the bottom right to resize the menu.
+
+The tabs, in order: **Spawn mobs, Edit Spawn, Party, Cast spell, Traps, Teleport, Control, Items, Rolls, Time, Notes/Marks, Travel, Settings**. On the campaign map only **Notes/Marks** and **Travel** work.
 
 ---
 
 ## Spawn mobs: bring in monsters
-Pick any monster in the game (or any custom monster from your campaign), choose how many, and click where they appear.
+Pick any monster in the game (or any custom monster from your campaign, including the ones you saved in **Edit Spawn**), choose how many, and click where they appear. Hover over a monster in the list to see its stats; monsters with a changed look are tagged **look**, and monsters you made in Edit Spawn are tagged **saved in Edit Spawn**.
 - **Place all** puts the group around one spot; **One at a time** lets you click a spot for each monster.
 - **How the fight starts:** a normal start, **party surprised**, **monsters surprised**, or **no fight yet**. With no fight yet, the monsters just stand there until someone notices them, and you can also have them appear **hidden (sneaking)**.
 
 **Use it to:** add reinforcements in the middle of a fight, stage an ambush, have guards arrive when the party makes too much noise, or plant a sneaking creature the heroes have to spot.
+
+## Edit Spawn: change a monster's look and stats
+**Adjust a monster on the map.** Click **Pick on the map...** and click a monster (or **Use the last placed**). Then change how it looks, and every player sees the change right away:
+- **Size:** make the model bigger or smaller (0.2x to 3x). **1x** puts it back.
+- **Color:** tint it with one of 15 colors, or **None**. **Strength** sets how strongly the color shows.
+- **Effect:** keep **Its own**, take it away (**None**), or borrow one: frost, fire, air, earth, fey, ghost, spectral, light or plant.
+- **Back to its normal look** undoes all of it.
+
+These look changes are only for show: they don't change the rules, and the monster still takes up the same squares. The changed look is kept in the save.
+
+**Save it as a new monster.** Below the look, type a **name** and change its **hit points, armor class, challenge rating, ability scores**, and each attack's **to-hit** and **damage** (for example `1d6+3`). You can also pick a **grid size** (Tiny, Small, Medium = 1 square; Large 2x2; Huge 3x3; Gargantuan 4x4). Click **Save look as "..."**: the new monster is added to your campaign on every PC, and the monster you adjusted is swapped for it in the same spot (during a fight it isn't swapped; place the new one from Spawn mobs). From then on you can place it from **Spawn mobs**.
+
+**Fix a saved monster.** The tab lists the monsters you saved, each with an **Edit** button; this works even when none is on the map. Change its look or stats and click **Save changes**: it keeps the same name, and every copy on the current map is replaced with the fixed one in the same spot (hidden ones stay hidden, wary ones stay wary). Copies come back at full health. During a fight, copies already on the map keep the old version; new ones get the fix. A saved monster's grid size can't change; save it as a new monster for that.
+
+Saved monsters live in your campaign inside every save, so players get them automatically. Your PC also keeps a copy in `Mods\SolastaDMMod\Looks\`, so they come back even after you update the campaign from the Dungeon Maker.
+
+**Use it to:** make a giant rat king, a blue-tinted ice kobold, a ghostly wolf, or quickly fix a monster whose attack hits too hard. (You can also set looks in the Dungeon Maker itself: see [[Building campaigns for the mod|DM-Building-Campaigns]].)
 
 ## Party: sideline heroes
 "Sidelining" takes a hero out of play without deleting them. They disappear from the map, skip fights, can't be hurt and earn no experience, until you bring them back with **Return and place...**, and you click where they reappear.
@@ -72,6 +91,20 @@ Roll ability checks, skill checks, tool checks and saving throws for the heroes,
 Advance time by days, hours and minutes, or **Skip to dawn** / **Skip to night**. Spells and conditions run out, lighting changes and players see the new time in their PC Menu. (Not during a fight.)
 
 **Use it to:** let the party rest, wait for nightfall before the break-in, or skip a long journey.
+
+## Notes/Marks: notes and marks on the map
+**Notes** are numbered boxes on the map that open to show text.
+- Type the note, choose **DM only** or **Players**, click **Place note**, then click a square, or click and drag to cover an area.
+- Click a note's number box to show or hide its text; the area it covers is shaded while the text is open. Yellow boxes are DM only, blue ones are shared with the players, green ones belong to players.
+- The list shows the notes in the current place, with **Show text**, **Edit** and **Delete**. You see every note, including the players' own.
+
+**Marks** are colored rectangles that everyone sees, to point something out to the party.
+- Pick a color (red, orange, yellow, green, blue or purple), click **Draw mark** and drag a rectangle (a click marks one square).
+- Click the **X** in a mark's top-right corner to delete it, or use **Delete** in the list. You can delete any mark; players can only delete their own.
+
+Both work on maps, on the open map view (M) and on the campaign map, and are kept in the save. **Notes on screen** and **Marks on screen** hide them on your screen only. Players have the same tab in their [[PC Menu|Player-PC-Menu]].
+
+**Use it to:** keep the rules for a trap where it matters, mark where the secret door is, show the party which way the tracks lead, or circle the area a spell will hit.
 
 ## Travel: road encounters
 On the campaign map: turn random encounters on or off, start a fight whenever you like, choose the monsters and the battle map, and decide who's surprised. See [[Travel and voting|DM-Travel-and-Voting]].

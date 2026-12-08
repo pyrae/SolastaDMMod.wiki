@@ -26,9 +26,29 @@ Leaving an attack slot empty doesn't mean "no attack": the game fills it in with
 ## Custom monsters and spells
 A custom monster keeps the spells of the creature you based it on. Check those before using a spellcaster against a low-level party.
 
+## Changing how a custom monster looks
+Add a **look tag** anywhere in a custom monster's description, and every copy of that monster looks different in the game:
+
+`[look: scale 0.5, tint light blue 60%, effect frost]`
+
+| Part | What it does |
+|---|---|
+| `scale N` | Model size times N, for example `scale 0.5` (half size) or `scale 2`. Only for show: the monster still takes up its normal squares. |
+| `tint COLOR NN%` | Recolors the monster. Colors: red, orange, yellow, yellow green, green, cyan, light blue, blue, indigo, purple, magenta, pink, white, gray, black, brown. The percentage is how strongly the color shows (leave it out for 60%). |
+| `effect NAME` | Gives it an effect borrowed from another creature: frost, fire, air, earth, fey, ghost, spectral, light or plant. `effect none` takes away the monster's own effect. |
+| `grid SIZE` | Changes how many squares it takes up: Tiny, Small, Medium (1 square), Large (2x2), Huge (3x3), Gargantuan (4x4). Unlike the others, this one changes the rules. |
+
+Separate the parts with commas; use only the ones you need. Players never see the tag: it's removed from the description in the game (the Dungeon Maker still shows it).
+
+The easiest way to find a look you like is the DM menu's **Edit Spawn** tab: try it on a monster in a game, and the tab shows the matching tag (**Look tag:** ...) that you can copy into the Dungeon Maker. See [[DM menu tabs|DM-Menu-Tabs]].
+
 ## Changing a campaign mid-adventure
-Every save keeps its own copy of the campaign, and multiplayer games always use the copy inside the save. So when you change your campaign after people have started playing, do this to bring the changes into their adventure:
+Every save keeps its own copy of the campaign, and multiplayer games always use the copy inside the save. That covers everything in the campaign file: maps, custom monsters (and their look tags), items, characters, loot. So when you change your campaign after people have started playing, do this to bring the changes into their adventure:
 1. In the Dungeon Maker, raise the campaign's **Version** number.
-2. Load the save in **single player** and choose **From Disk** when asked.
+2. Load the save in **single player** and choose **From Disk** when asked. (The game only offers this in single player.)
 3. Save straight away.
 4. Load that new save in multiplayer.
+
+Monsters you saved in the DM menu's **Edit Spawn** tab aren't in the campaign file, but your PC puts them back in automatically when the campaign loads. Map notes and marks are kept in the save, so they carry on too.
+
+Updating the **DM Mod itself** is different and doesn't need any of this: see [[DM: Getting started|DM-Getting-Started]].

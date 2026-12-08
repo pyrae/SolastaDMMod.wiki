@@ -12,7 +12,7 @@
 3. The build copies the mod into `<Solasta folder>\Mods\SolastaDMMod\`.
 
 ## Release a new version
-1. Raise `Version` in `Info.json`.
+1. Raise the version in `Info.json` and in `SolastaDMMod.csproj` (`<Version>`).
 2. Build.
 3. Install the new `SolastaDMMod.dll` and `Info.json` on **every** PC that will play: the DM's and all players'. For your own test PCs you can copy the two files over. For players, build new downloads (below). (DMs: see [[Sharing the mod with players|DM-Sharing-the-Mod]].)
 4. Restart the game fully on each PC. Mismatched versions between PCs can desync the game.
@@ -52,4 +52,4 @@ Upload both zips to a GitHub release on the repository (`gh release create v<ver
 
 ## Commit messages
 Start with the version number, then a short summary, for example:
-`v0.23.4 time, DM cue auto-pause, combat log file`
+`DM mod 0.25.2: area and campaign-map notes, marks, Edit Spawn, 48 px resize corners`

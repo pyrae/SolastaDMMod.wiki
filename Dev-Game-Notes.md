@@ -27,6 +27,20 @@ An exit triggers only when the **whole party** stands inside its area. Unfinishe
 - **Empty attack slots get filled** on load from the creature look's default attack list. Set every slot deliberately.
 - **Custom monsters keep the base look's spells:** the spell list and caster level come from the creature they're based on.
 - **Each Dungeon Maker custom monster gets its own copy of its look data**, built on every PC when the campaign loads. Changing one custom monster's look doesn't affect the base creature or other monsters.
+- **Monster models use the shader `Custom/CharacterArmor`**, which has no `_Color`: a tint works through `_BaseColor` plus an `_EmissionColor` glow.
+- **Grid size is read from the monster's definition** every time its size is refreshed (for example when it gets a condition), so a placed monster can't change size; only a new definition (a new custom monster) can.
+- **Every copy of a monster shares one definition.** Changing a definition's stats changes every copy. Some stats are read again each time (attacks, armor class, challenge rating), others are set once when the monster appears (ability scores, hit points), which is why Edit Spawn replaces the copies on the map.
+- **A custom monster added while playing** goes into the running campaign (`Session.UserCampaign.UserMonsters`, then `LoadUserMonster`); the save carries it. The game keeps a packed copy of the campaign after the first save, so that copy must be cleared for the next save to include the new monster.
+
+## Unfinished Business patches to know about
+- **A Harmony prefix that returns false skips every prefix that runs after it.** Unfinished Business has several such prefixes, so DM Mod prefixes on the same methods need `[HarmonyPriority(Priority.First)]`. At startup the DM Mod lists in `DmMod.log` every method where another mod's prefix runs before ours.
+- `GameLocationSelectionManager.OnCommandJustActivated`: Unfinished Business always replaces it (hero selection keys), and `ViewLocation.OnCommandJustActivated` in some cases.
+- `CharacterActionAttack.ExecuteImpl`: replaced by Unfinished Business.
+- `UserCharacter.CreateMonsterDefinition`: replaced by Unfinished Business. For an attack slot **not** listed as changed (`OverridenAttributes` "Attack1" to "Attack4"), it uses the base game's attack as is, so a changed to-hit or damage needs that attack marked as changed.
+
+## Mouse and camera
+- `View.HandleInputs` reads the mouse every frame. A left-button drag goes to the camera first (`View.OnDragMainPointer` → camera mode), then to the cursor. On the campaign map the camera pans on a left-button drag. Holding back a drag in the cursor alone doesn't stop the campaign map panning.
+- Camera keys (W, A, S, D, rotate, zoom) are read through `InputManager.IsCommandActive` every frame, on maps and the campaign map alike.
 
 ## Unity GUI on a second monitor
 Unity tracks the mouse position in the pixels of whichever monitor the mouse is on. As a result, GUI drawn on monitor 2 showed hover highlights whenever the mouse was over the same spot on monitor 1. The DM Mod turns hover off on monitor 2 while the mouse isn't there.

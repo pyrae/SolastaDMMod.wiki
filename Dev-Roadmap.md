@@ -1,31 +1,23 @@
 # Developer: Roadmap
 
-## Up next: monster look changes
-Let the DM change how Dungeon Maker custom monsters look. This is visual only, and safe per monster because each custom monster has its own copy of its look data.
-
-| Change | Rough size |
-|---|---|
-| Scale (bigger or smaller model) | Small |
-| Particle effects (frost, glow, fire) | Medium |
-| Tint (recolor) | Medium; only some creatures support it |
-| Humanoid NPC looks (race, sex, armor, helmet) | Medium to large |
-
-A monster's grid size stays separate: shrinking a Huge creature's model doesn't change the squares it takes up.
-
 ## Ideas for soon
 - DM "force success" on a roll
 - Hide trapdoors until they're found
 - Lore cues where players see a short tag and the DM sees full details
 - Paint difficult terrain
-- Show the party's noise and stealth range to the DM
 - Spawn menu favorites; hide test entries
 - Widen party teleporters like exits
 - Contested checks, initiative rolls, rolls for monsters and NPCs
-- 3D dice for the plain dice rollers
-- Rolls for sidelined heroes
+- Remove or add a hero partway through a campaign
+
+## Known bugs
+- Trees can grow inside a free-built house or on its edge, where the Dungeon Maker shows none (likely because a free-built house has no floor piece).
 
 ## Ideas for later
-- A check that every area can be reached and left
+- Delete saved monsters (for now they can be changed in Edit Spawn or left unused)
+- Humanoid monster looks (race, sex, armor, helmet)
 - Using the game's quest system
 - Custom crafting
+- Gathering food and crafting ingredients
+- Distance-based voice chat in Discord
 - Support for newer Unity Mod Manager versions

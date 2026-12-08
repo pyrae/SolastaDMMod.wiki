@@ -1,8 +1,8 @@
 # Solasta DM Mod
 
-A Unity Mod Manager mod for *Solasta: Crown of the Magister* that lets one person run a multiplayer game as a live Dungeon Master (DM). The DM can pause the game, spawn monsters, cast spells, give items, roll checks for the heroes, move time forward, run travel encounters, and more. Every DM action stays in sync on every player's PC.
+A Unity Mod Manager mod for *Solasta: Crown of the Magister* that lets one person run a multiplayer game as a live Dungeon Master (DM). The DM can pause the game, spawn monsters and change how they look and fight, cast spells, give items, roll checks for the heroes, move time forward, run travel encounters, put notes and colored marks on the map, and more. Every DM action stays in sync on every player's PC.
 
-**Latest version:** 0.23.4 (the "time, DM cue pause and combat log" update)
+**Latest version:** 0.25.2 (the "map notes, marks and monster editing" update)
 
 ## Pick your section
 

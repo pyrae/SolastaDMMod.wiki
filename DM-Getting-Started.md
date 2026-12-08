@@ -12,6 +12,14 @@ If you'd rather install the parts yourself: Unity Mod Manager **0.24.0 to 0.27.1
 
 **After every update:** install the new version on your PC, send the new download to your players, and have everyone restart the game completely. Reloading a save isn't enough.
 
+## Updating partway through a campaign
+
+There are two kinds of update, and they work differently:
+1. **A new version of the DM Mod** (new tools, fixes). Nothing of the mod is stored in your saves; it's loaded from the game's `Mods` folder when the game starts. So install the new version on every PC (see [[Sharing the mod with players|DM-Sharing-the-Mod]]), restart the game completely, and keep playing from your existing save. No new campaign needed.
+2. **Changes to your campaign in the Dungeon Maker** (maps, custom monsters, items, characters). Every save keeps its own copy of the campaign, so these changes don't reach an adventure in progress by themselves. Follow the steps in [[Changing a campaign mid-adventure|DM-Building-Campaigns#changing-a-campaign-mid-adventure]].
+
+Either way, your map notes and marks, and the monsters you saved in **Edit Spawn**, carry on.
+
 ## Run a session
 
 1. **Host** a multiplayer game. Whoever hosts is the DM.
@@ -36,6 +44,6 @@ The toolbar, the DM menu and a copy of the combat log move to your second screen
 ## Where next
 
 - [[DM menu tabs|DM-Menu-Tabs]]: everything in the DM menu
-- [[Always-on tools|DM-Always-On-Tools]]: pause, fog view, zoom, surprise, DM cues, the combat log
+- [[Always-on tools|DM-Always-On-Tools]]: pause, fog view, zoom, surprise (including "no fight"), DM cues, the combat log
 - [[Travel and voting|DM-Travel-and-Voting]]: road encounters and the players' votes
 - [[Building campaigns for the mod|DM-Building-Campaigns]]: tips for the Dungeon Maker

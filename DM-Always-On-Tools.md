@@ -15,7 +15,10 @@ Keep scrolling out past the game's normal limit to see more of the map. A small 
 Since your placeholder character is sidelined, the camera follows the players' party. Press W, A, S or D to move it yourself.
 
 ## Surprise
-When monsters start a fight, the game pauses and asks you who is surprised. You can also let the game decide.
+When monsters spot the party and a fight is about to start, the game pauses and asks you:
+- **Nobody surprised**, **Party surprised** or **Monsters surprised**: the fight starts right away.
+- **Let the game decide**: the game's own stealth and perception rules choose (unpausing does the same).
+- **No fight - make them wary**: no fight starts. The monsters become wary: they won't attack, but if the party attacks them, their group fights back. Use it when monsters you placed with "no fight yet" spot the party and you want a conversation instead of a battle.
 
 ## End or skip a turn
 In combat, use **End turn** or **Skip turn** on the toolbar.

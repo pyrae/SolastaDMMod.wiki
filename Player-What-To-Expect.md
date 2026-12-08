@@ -23,6 +23,9 @@ The DM can ask you to make a roll, or roll for your hero in secret. A secret rol
 - Your party is moved to another spot on the map.
 - Time jumps ahead (watch the clock in your PC Menu).
 - In combat, the DM may end or skip a turn.
+- Monsters look different from usual (bigger, smaller, recolored, glowing with frost or fire): the DM changed them.
+- Monsters you expected to attack just watch you warily: they won't start a fight, but they'll fight back if you attack.
+- Numbered boxes and colored rectangles appear on the map: the DM's notes and marks. You can make your own in the [[PC Menu|Player-PC-Menu]].
 
 ## Leaving an area
 

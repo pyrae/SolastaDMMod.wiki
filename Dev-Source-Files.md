@@ -5,7 +5,7 @@ Each feature lives in its own file in the `SolastaDMMod` folder. This page is a 
 ## Core
 | File | What it does |
 |---|---|
-| `Main.cs` | Unity Mod Manager entry point (`Main.Load`), Harmony setup, logging to `DmMod.log`, quit hook |
+| `Main.cs` | Unity Mod Manager entry point (`Main.Load`), Harmony setup, logging to `DmMod.log`, quit hook, patch order check |
 | `DmSession.cs` | Host = DM; DM leaving sends players to the main menu; only the DM saves |
 | `DmNetwork.cs` | Synced timed commands over Photon (every PC runs a command on the same tick) |
 | `DmSettings.cs` | DM settings (message look, fog strength, second monitor, cue banner text) |
@@ -20,11 +20,12 @@ Each feature lives in its own file in the `SolastaDMMod` folder. This page is a 
 | `DmLog.cs` | Copy of the combat log on the second monitor (game colors, hover details) |
 | `DmOverlay.cs` | Top-of-screen messages |
 | `DmTooltip.cs` | Hover text in the DM menu |
-| `DmKeys.cs` | Typing in DM boxes doesn't fire game keys |
-| `DmInput.cs` | Hotkeys and input handling |
+| `DmKeys.cs` | Typing in DM boxes doesn't fire game keys (runs before Unfinished Business) |
+| `DmInput.cs` | Hotkeys and input handling; map clicks and drags held back while a DM tool is waiting for the map |
 | `DmZoom.cs` | Extra zoom past the game's limit |
 | `DmCamera.cs` | Camera follows the party when the DM has no active heroes |
-| `DmPlayerMenu.cs` | Players' PC Menu (Rolls, Settings, clock) |
+| `DmPlayerMenu.cs` | Players' PC Menu (Rolls, Notes/Marks, Settings, clock) |
+| `DmGrip.cs` | The big resize corner shared by the DM menu, PC Menu, combat log copy and toolbar |
 
 ## DM tools
 | File | What it does |
@@ -46,12 +47,15 @@ Each feature lives in its own file in the `SolastaDMMod` folder. This page is a 
 | `DmCombatLog.cs` | Combat log file, one timeline per playthrough, session lines |
 | `DmTravel.cs` | Travel tab: encounter roll, Fight now, fight maps, custom monsters |
 | `DmVote.cs` | Player votes: encounter window, trips, rests |
-| `DmSurprise.cs` | DM picks who is surprised |
+| `DmSurprise.cs` | DM picks who is surprised, or "no fight - make them wary"; stops wary/neutral monsters attacking outside combat |
 | `DmTurns.cs` | End turn / Skip turn |
 | `DmWipe.cs` | Party wipe pauses instead of the defeat screen |
 | `DmExits.cs` | Widens exits to at least 6 x 6 |
 | `DmSaveNames.cs` | Fills the campaign name into fight-map save headers (`campaign-names.txt`) |
 | `DmExport.cs` | Export monsters, spells and items to CSV |
+| `DmNotes.cs` | Map notes and marks (DM and players): areas, campaign map, kept in a save variable |
+| `DmLooks.cs` | Monster look tags (`[look: ...]`): scale, tint, effect, grid size; live looks on placed monsters |
+| `DmLooksPanel.cs` | The Edit Spawn tab: adjust a placed monster, Save look as a new monster, edit saved monsters; the DM's saved-monster file (`Looks\<campaign>.txt`) |
 
 ## Player downloads (`package` folder)
 | File | What it does |
