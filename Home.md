@@ -1,6 +1,6 @@
 # Solasta DM Mod
 
-A Unity Mod Manager mod for *Solasta: Crown of the Magister* that lets one person run a multiplayer game as a live Dungeon Master (DM). The DM can pause the game, spawn monsters and change how they look and fight, cast spells, give items, roll checks for the heroes, move time forward, run travel encounters, put notes and colored marks on the map, and more. Every DM action stays in sync on every player's PC.
+A Unity Mod Manager mod for *Solasta: Crown of the Magister* that lets one person run a multiplayer game as a live Dungeon Master (DM). The DM can pause the game, spawn monsters and change how they look and fight, cast spells, give items, roll checks for the heroes, move time forward, run travel encounters, put notes and colored marks on the map, and more. Every DM action stays in sync on every player's PC. With a second monitor, the DM's tools move off the game screen entirely, leaving it clear for the map and the action.
 
 **Latest version:** 0.25.2 (the "map notes, marks and monster editing" update)
 
@@ -15,6 +15,7 @@ A Unity Mod Manager mod for *Solasta: Crown of the Magister* that lets one perso
 ## Summary of features
 
 ### DM
+- **Second monitor:** if you have two screens, move the DM toolbar, the DM menu and a copy of the combat log onto the second one. Your game screen stays clear for the map and the action, and the game's own combat log is hidden on your PC since its copy is on the second screen.
 - **Spawn mobs:** bring in any monster, mid-fight or as an ambush, in plain sight or sneaking.
 - **Edit Spawn:** change a monster's size, color and effects, or save it as a new monster with your own stats.
 - **Party:** sideline heroes whose players are away, and your own DM placeholder.
@@ -53,3 +54,7 @@ A Unity Mod Manager mod for *Solasta: Crown of the Magister* that lets one perso
 - **Unfinished Business** (tested with 1.5.97.127): [download](https://github.com/EnderWiggin/SolastaUnfinishedBusiness/releases)
 
 The DM Mod's downloads already include Unity Mod Manager 0.27.10 and Unfinished Business 1.5.97.127, so players don't need to fetch them separately. The links above are for anyone installing everything themselves.
+
+## Support the mod
+
+The DM Mod is free. If you'd like to support it, you can leave a tip on [Ko-fi](https://ko-fi.com/pyrae).
