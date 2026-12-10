@@ -8,7 +8,7 @@
 - Spawn menu favorites; hide test entries
 - Widen party teleporters like exits
 - Contested checks, initiative rolls, rolls for monsters and NPCs
-- Remove or add a hero partway through a campaign
+- Completely remove or bring in a new hero partway through a campaign
 
 ## Known bugs
 - Trees can grow inside a free-built house or on its edge, where the Dungeon Maker shows none (likely because a free-built house has no floor piece).
