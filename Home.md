@@ -2,7 +2,7 @@
 
 A Unity Mod Manager mod for *Solasta: Crown of the Magister* that lets one person run a multiplayer game as a live Dungeon Master (DM). The DM can pause the game, spawn monsters and change how they look and fight, cast spells, give items, roll checks for the heroes, move time forward, run travel encounters, put notes and colored marks on the map, and more. Every DM action stays in sync on every player's PC. With a second monitor, the DM's tools move off the game screen entirely, leaving it clear for the map and the action.
 
-**Latest version:** 0.25.2 (the "map notes, marks and monster editing" update)
+**Latest version:** 0.25.2 beta (the "map notes, marks and monster editing" update). Changes in each version: [Version history](Version-History).
 
 ## Pick your section
 
@@ -45,6 +45,7 @@ A Unity Mod Manager mod for *Solasta: Crown of the Magister* that lets one perso
 - **The DM sidelines a placeholder character.** The game makes the DM bring at least one character into the game. It's only a placeholder for the DM, so the DM sidelines it (takes it out of play) in the DM menu's **Party** tab. See [DM: Getting started](DM-Getting-Started).
 - **Everyone needs the mod.** The DM and every player need the same version of the DM Mod, plus all of Solasta's DLCs, Unity Mod Manager **0.24.0 to 0.27.10** and the Unfinished Business mod (see Requirements below). One download, with a Setup wizard, installs all of the mods. See [Player: Getting started](Player-Getting-Started).
 - **DM tools are multiplayer only.**
+- Has not been tested with other mods. Not compatible with mods that install their own winhttp.dll.
 
 ## Requirements
 
@@ -54,6 +55,18 @@ A Unity Mod Manager mod for *Solasta: Crown of the Magister* that lets one perso
 - **Unfinished Business** (tested with 1.5.97.127): [download](https://github.com/EnderWiggin/SolastaUnfinishedBusiness/releases)
 
 The DM Mod's downloads already include Unity Mod Manager 0.27.10 and Unfinished Business 1.5.97.127, so players don't need to fetch them separately. The links above are for anyone installing everything themselves.
+
+## Problems or questions
+
+Found a bug? [Report it on GitHub](https://github.com/pyrae/SolastaDMMod/issues/new/choose): the form asks for the details and log files that help fix it (you need a free GitHub account). Questions and ideas go to [Discussions](https://github.com/pyrae/SolastaDMMod/discussions).
+
+## Credits
+
+The downloads include, unchanged:
+- **Unfinished Business** 1.5.97.127 from [EnderWiggin's GitHub](https://github.com/EnderWiggin/SolastaUnfinishedBusiness) (MIT License), a fork of [jayleew's](https://github.com/jayleew/SolastaUnfinishedBusiness), which is a fork of [VenomousBanshee's original](https://github.com/VenomousBanshee/SolastaUnfinishedBusiness). All credit for Unfinished Business goes to its authors and contributors.
+- **Unity Mod Manager** 0.27.10 by [newman55](https://www.nexusmods.com/site/mods/21) (MIT License).
+
+The DM Mod is not affiliated with or endorsed by the authors of Unfinished Business or Unity Mod Manager, or by Tactical Adventures.
 
 ## Support the mod
 

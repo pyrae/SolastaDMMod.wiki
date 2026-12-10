@@ -47,3 +47,7 @@ The toolbar, the DM menu and a copy of the combat log move to your second screen
 - [[Always-on tools|DM-Always-On-Tools]]: pause, fog view, zoom, surprise (including "no fight"), DM cues, the combat log
 - [[Travel and voting|DM-Travel-and-Voting]]: road encounters and the players' votes
 - [[Building campaigns for the mod|DM-Building-Campaigns]]: tips for the Dungeon Maker
+
+## Problems?
+
+Found a bug? [Report it on GitHub](https://github.com/pyrae/SolastaDMMod/issues/new/choose). Questions and ideas: [Discussions](https://github.com/pyrae/SolastaDMMod/discussions).

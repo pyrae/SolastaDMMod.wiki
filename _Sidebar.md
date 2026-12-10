@@ -1,5 +1,7 @@
 **[[Home]]**
 
+**[[Version history|Version-History]]**
+
 **Players**
 - [[Getting started|Player-Getting-Started]]
 - [[Sharing your character|Player-Sharing-Your-Character]]
@@ -22,5 +24,4 @@
 - [[Building and installing|Dev-Building-and-Installing]]
 - [[Source files|Dev-Source-Files]]
 - [[Game behavior notes|Dev-Game-Notes]]
-- [[Version history|Dev-Version-History]]
 - [[Roadmap|Dev-Roadmap]]

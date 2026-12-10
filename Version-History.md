@@ -1,4 +1,4 @@
-# Developer: Version history
+# Version history
 
 Newest first.
 

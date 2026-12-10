@@ -107,3 +107,7 @@ Tick both if you want Solasta back the way it was before. The DM Mod's logs are 
 - [[Sharing your character|Player-Sharing-Your-Character]]: how to send your hero to the DM before the first session
 - [[What to expect|Player-What-To-Expect]]: what's different about playing with a live DM
 - [[Voting|Player-Voting]]: how the group decides where to go, how to handle encounters and when to rest
+
+## Problems?
+
+Found a bug? [Report it on GitHub](https://github.com/pyrae/SolastaDMMod/issues/new/choose). Questions and ideas: [Discussions](https://github.com/pyrae/SolastaDMMod/discussions).
