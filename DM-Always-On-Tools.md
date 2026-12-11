@@ -5,6 +5,8 @@ These work by themselves or from the toolbar; you don't need the DM menu.
 ## Pause
 Whatever is happening finishes, then nobody can act until you unpause. Players can still open their menu, inventory, map and journal, and move the camera.
 
+Pause works in multiplayer only. In [[practice mode|DM-Practice-Mode]] (single player) the button shows a note instead.
+
 ## Fog view
 The black fog of war becomes see-through **on your screen only**, so you can see where everything is. Monsters the party can't see are labeled **unseen** or **hidden**. Set how see-through it is in Settings.
 
@@ -24,12 +26,14 @@ When monsters spot the party and a fight is about to start, the game pauses and 
 In combat, use **End turn** or **Skip turn** on the toolbar.
 
 ## Party wipe
-If the whole party goes down, the game pauses instead of showing "game over", and you decide what happens.
+If the whole party goes down, the game pauses instead of showing "game over", and you decide what happens. Multiplayer only; in practice mode the game's own "game over" rules apply.
 
 ## DM cues
 A DM cue is a hidden spot you place in your campaign with the Dungeon Maker. When the party walks onto one, the game pauses for everyone so you can describe what happens.
 - **You** see the cue's name, for example "Campfires - DM".
 - **Players** see "Somethings Up... - DM" (you can change the first part in Settings).
+
+In practice mode (single player), cues don't pause the game.
 
 How to set them up: [[Building campaigns for the mod|DM-Building-Campaigns]].
 

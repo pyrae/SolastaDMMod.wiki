@@ -17,6 +17,7 @@ Each player sends you one file named after their hero, for example `Mira.chr`.
 1. Start Solasta and begin your custom campaign in **single player**.
 2. Choose the players' heroes, plus your own DM placeholder hero.
 3. **As soon as the game loads, save.**
+4. Optional: get the heroes ready with the DM tools, which work in single player too (see [[Practice mode|DM-Practice-Mode]]). For example, hand out starting gear in the DM menu's **Items** tab. Then save again, and use that save in the next step.
 
 ## 4. Host it in multiplayer
 1. Go back to the main menu, start a **multiplayer** game and **load that save**.

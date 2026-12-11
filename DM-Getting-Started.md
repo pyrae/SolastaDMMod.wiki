@@ -20,6 +20,10 @@ There are two kinds of update, and they work differently:
 
 Either way, your map notes and marks, and the monsters you saved in **Edit Spawn**, carry on.
 
+## Before your first session
+- **Practice on your own.** Load any game in single player and the DM tools work on your PC alone (except Pause). See [[Practice mode|DM-Practice-Mode]].
+- **Get your players' heroes ready.** While you set up the campaign with their heroes in single player, use the DM menu to hand out starting gear or make other changes. See [[Starting a campaign with your players' heroes|DM-Starting-a-Campaign]].
+
 ## Run a session
 
 1. **Host** a multiplayer game. Whoever hosts is the DM.
@@ -31,7 +35,7 @@ Either way, your map notes and marks, and the monsters you saved in **Edit Spawn
 Good to know:
 - **Only you can save** the game.
 - **If you leave, the session ends** and players go back to the main menu.
-- **The DM tools only work in multiplayer.** To try them out on your own, you need a second PC to join your game.
+- **Pause works in multiplayer only.** Everything else also works in single player; see [[Practice mode|DM-Practice-Mode]].
 
 ## Using a second monitor (optional)
 

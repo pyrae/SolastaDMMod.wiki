@@ -11,10 +11,12 @@
 
 **DMs**
 - [[Getting started|DM-Getting-Started]]
+- [[Practice mode|DM-Practice-Mode]]
 - [[Sharing the mod with players|DM-Sharing-the-Mod]]
 - [[Starting a campaign with your players' heroes|DM-Starting-a-Campaign]]
 - [[Toolbar and hotkeys|DM-Toolbar-and-Hotkeys]]
 - [[DM menu tabs|DM-Menu-Tabs]]
+- [[Rolls|DM-Rolls]]
 - [[Always-on tools|DM-Always-On-Tools]]
 - [[Travel and voting|DM-Travel-and-Voting]]
 - [[Building campaigns for the mod|DM-Building-Campaigns]]

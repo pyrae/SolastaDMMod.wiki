@@ -7,7 +7,7 @@ Each feature lives in its own file in the `SolastaDMMod` folder. This page is a 
 |---|---|
 | `Main.cs` | Unity Mod Manager entry point (`Main.Load`), Harmony setup, logging to `DmMod.log`, quit hook, patch order check |
 | `DmSession.cs` | Host = DM; DM leaving sends players to the main menu; only the DM saves |
-| `DmNetwork.cs` | Synced timed commands over Photon (every PC runs a command on the same tick) |
+| `DmNetwork.cs` | Synced timed commands over Photon (every PC runs a command on the same tick); practice mode in single player (Photon's offline room) |
 | `DmSettings.cs` | DM settings (message look, fog strength, second monitor, cue banner text) |
 | `Info.json` | Mod ID, version, Unity Mod Manager version, Unfinished Business requirement |
 

@@ -13,6 +13,14 @@ Pick any monster in the game (or any custom monster from your campaign, includin
 - **Place all** puts the group around one spot; **One at a time** lets you click a spot for each monster.
 - **How the fight starts:** a normal start, **party surprised**, **monsters surprised**, or **no fight yet**. With no fight yet, the monsters just stand there until someone notices them, and you can also have them appear **hidden (sneaking)**.
 
+**Finding a monster:** type part of its name in **Search**, or narrow the list with the filters:
+- **Challenge:** its challenge rating.
+- **Type:** beast, humanoid, undead and so on.
+- **List:** **Monsters** and **NPCs** are the creatures the Dungeon Maker offers; **Story & summons** are the game's other creatures (story characters, summoned creatures).
+- **Faction:** **Hostile monsters**, **Neutral monsters**, **Party**, or **Other (story factions)**.
+
+The line under the filters shows how many monsters match. **Reset** puts every filter back to **All** and clears the search. The Travel tab's monster list uses the same search and filters.
+
 **Use it to:** add reinforcements in the middle of a fight, stage an ambush, have guards arrive when the party makes too much noise, or plant a sneaking creature the heroes have to spot.
 
 ## Edit Spawn: change a monster's look and stats
@@ -40,6 +48,16 @@ Saved monsters live in your campaign inside every save, so players get them auto
 ## Cast spell: magic from nowhere, or from anyone
 - **Cast any spell** on anyone, with no visible caster. You choose the spell level, the save DC, and whether attack spells hit automatically or roll against each target's armor. Multi-dart spells like Magic Missile let you click each dart.
 - **Cast as:** pick any creature on the map, and it really casts the spell, with its animation, spell clouds and concentration, at no cost to the creature.
+
+**Finding a spell:** type part of its name in **Search**, or narrow the list with the filters:
+- **Class:** spells on that class's list.
+- **Level:** cantrip or level 1 to 9.
+- **School:** evocation, necromancy and so on.
+- **Save:** the ability the target saves with, or **None**.
+- **Target:** **Area** or **Single**.
+- **Caster:** **Works without a caster**, or **Needs a caster** (these only work with **Cast as**).
+
+Some spells have copies with the same name (versions from Unfinished Business, invocations or items). They're hidden unless you click **Show variants**. **Reset** puts every filter back to **All**, hides the variants again and clears the search.
 
 **Use it to:** heal a dying hero, raise the dead, curse someone who reads the wrong scroll, let a villain cast a spell it doesn't normally have, or have a stone statue breathe fire.
 
@@ -74,16 +92,18 @@ The tab also lists the **monsters in the party** (and who plays each), the **neu
 
 Silent for the players: you narrate what happened.
 
+**Finding an item:** type part of its name in **Search**, or narrow the list with the filters:
+- **Category:** **Weapon**, **Armor**, **Ammunition**, **Magic device / potion / scroll**, **Tool** and so on.
+- **Rarity:** **Mundane**, **Common**, **Uncommon**, **Rare**, **Very rare** or **Legendary**.
+- **Magic:** **Magical** or **Not magical**.
+- **List:** starts on **Dungeon Maker + campaign** (the items the Dungeon Maker offers, plus your campaign's own items). **Campaign items only** shows just your campaign's items; **Everything** shows every item in the game.
+
+**Reset** puts the filters back (**List** back to **Dungeon Maker + campaign**) and clears the search.
+
 **Use it to:** reward clever play, let a thief steal something, have a cursed item vanish, or pay the party for a job.
 
 ## Rolls: ask for checks and saves
-Roll ability checks, skill checks, tool checks and saving throws for the heroes, with the game's own rules, bonuses and dice.
-- Pick heroes (or the whole party), the check or save, the DC, and advantage or disadvantage.
-- **Against** (saves): magic, a condition (like poison or fear) or a damage type, so racial and item bonuses apply correctly.
-- **Who sees it:** only you (players see "DM - Rolling..."), you and the player, or everyone.
-- **Roll now** rolls at once; **Send to players** asks each player to roll their own hero from their PC Menu.
-- **Favorites:** save up to 5 rolls you use often. Mark your placeholder hero **Never rolls** to keep it out of every roll.
-- **Dice roller:** roll any dice.
+Roll ability checks, skill checks, tool checks and saving throws for the heroes, with the game's own rules, bonuses and dice. Roll them yourself or send them to the players, in secret or openly; keep up to 5 favorites with each save; and roll any dice. Step by step: [[Rolls|DM-Rolls]].
 
 **Use it to:** call for a secret Perception check, have everyone save against a sudden gas, or ask the rogue to roll Thieves' Tools.
 

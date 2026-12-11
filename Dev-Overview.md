@@ -28,7 +28,7 @@ Features that only change what the DM sees (fog view, extra zoom, the second mon
 Spells and traps the DM triggers don't name the DM.
 
 ## Testing
-- The DM tools only work in multiplayer, so testing needs **two PCs**: one hosting as DM, one joining as a player.
+- Testing the DM tools as players see them needs **two PCs**: one hosting as DM, one joining as a player. Practice mode (single player) lets you check the DM's side on one PC, except Pause.
 - Install the **same build on both PCs** and restart the game fully after each install.
 - Logs to check:
   - `Mods\SolastaDMMod\Logs\DmMod.log`: the mod's own log, kept across game launches. (Unity Mod Manager's `Log.txt` and Unity's `Player.log` start fresh every launch.)

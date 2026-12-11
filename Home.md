@@ -15,6 +15,7 @@ A Unity Mod Manager mod for *Solasta: Crown of the Magister* that lets one perso
 ## Summary of features
 
 ### DM
+- **Practice mode:** in single player the DM tools work on your PC alone (except Pause), so you can learn them, or get your players' heroes ready, without anyone joining.
 - **Second monitor:** if you have two screens, move the DM toolbar, the DM menu and a copy of the combat log onto the second one. Your game screen stays clear for the map and the action, and the game's own combat log is hidden on your PC since its copy is on the second screen.
 - **Spawn mobs:** bring in any monster, mid-fight or as an ambush, in plain sight or sneaking.
 - **Edit Spawn:** change a monster's size, color and effects, or save it as a new monster with your own stats.
@@ -44,7 +45,7 @@ A Unity Mod Manager mod for *Solasta: Crown of the Magister* that lets one perso
 - **The host is the DM.** Whoever hosts the multiplayer room is the DM for that session. Only the DM can save. If the DM leaves, everyone goes back to the main menu.
 - **The DM sidelines a placeholder character.** The game makes the DM bring at least one character into the game. It's only a placeholder for the DM, so the DM sidelines it (takes it out of play) in the DM menu's **Party** tab. See [DM: Getting started](DM-Getting-Started).
 - **Everyone needs the mod.** The DM and every player need the same version of the DM Mod, plus all of Solasta's DLCs, Unity Mod Manager **0.24.0 to 0.27.10** and the Unfinished Business mod (see Requirements below). One download, with a Setup wizard, installs all of the mods. See [Player: Getting started](Player-Getting-Started).
-- **DM tools are multiplayer only.**
+- **Full DM tools in multiplayer; practice mode in single player.** In single player the DM tools work on your PC alone, except Pause. See [DM: Practice mode](DM-Practice-Mode).
 - Has not been tested with other mods. Not compatible with mods that install their own winhttp.dll.
 
 ## Requirements
