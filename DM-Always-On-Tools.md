@@ -48,4 +48,4 @@ Your PC saves a running record of the adventure as a text file, so you can look 
 To leave an area, the whole party has to stand in the exit zone. The DM Mod makes exit zones at least 6 x 6 squares so everyone fits.
 
 ## Troubleshooting log
-If something goes wrong, the mod writes details to `Mods\SolastaDMMod\Logs\DmMod.log`. Send this file along with any bug report.
+If something goes wrong, the mod writes details to `Mods\SolastaDMMod\Logs\DmMod.log`. Before reporting a bug, try the checks in [If something goes wrong](Player-Getting-Started#if-something-goes-wrong); then send this file along with your bug report.
