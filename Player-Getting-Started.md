@@ -92,9 +92,10 @@ Tick both if you want Solasta back the way it was before. The DM Mod's logs are 
 ## If something goes wrong
 
 - **The mods aren't listed in Ctrl+F10, or Ctrl+F10 does nothing:** run Setup again and check the game folder on the Game folder page.
-- **Setup stopped with a message:** take a screenshot of the message and send it to your DM.
-- **Setup finished but something isn't right:** send your DM the file `Mods\SolastaDMMod\install-log.txt` from your game folder. Setup writes everything it did there.
-- **A problem during a game:** send your DM the file `Mods\SolastaDMMod\Logs\DmMod.log` from your game folder. Say what you were doing and roughly what time it happened.
+- **Anything else:** [file a bug report on GitHub](https://github.com/pyrae/SolastaDMMod/issues/new?template=bug_report.yml) (you need a free GitHub account). Attach what fits your problem:
+  - **Setup stopped with a message:** a screenshot of the message.
+  - **Setup finished but something isn't right:** the file `Mods\SolastaDMMod\install-log.txt` from your game folder. Setup writes everything it did there.
+  - **A problem during a game:** the log files the form lists. Collect them right after the problem, because some start over every time the game starts. Say what you were doing and roughly what time it happened.
 
 ## Join the game
 
