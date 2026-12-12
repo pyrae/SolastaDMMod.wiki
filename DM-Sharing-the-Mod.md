@@ -4,7 +4,7 @@ Every player needs **exactly the same version** of the DM Mod as you. The mod co
 
 | Download | What's in it |
 |---|---|
-| `SolastaDMMod-<version>-Setup.zip` | **Recommended.** A Windows Setup wizard that installs Unity Mod Manager, Unfinished Business, the DM Mod and the DM's Unfinished Business settings. |
+| `SolastaDMMod-<version>-Setup.zip` | **Recommended.** A Windows Setup wizard that installs Unity Mod Manager, Unfinished Business, the DM Mod and its default Unfinished Business settings. |
 | `SolastaDMMod-<version>-Manual-Install.zip` | The same parts as loose files, with a step-by-step guide (`MANUAL INSTALL.txt`) for players who'd rather install by hand. |
 
 Each player needs only **one** of the two. `<version>` is the DM Mod's version number, for example `0.25.2`.
@@ -30,8 +30,18 @@ Windows will warn them about Setup ("Windows protected your PC") because it isn'
 ## Players who already use Unfinished Business
 
 Players don't need to remove anything first:
-- **With Setup:** if they have a different version of Unfinished Business, Setup offers to replace it and keeps the old one in a `Mods-backups` folder. If their Unfinished Business settings differ from yours, Setup asks whether to use yours. Their own settings are kept as a backup either way.
-- **By hand:** step 5 of `MANUAL INSTALL.txt` shows them how to load your settings in the game.
+- **With Setup:** if they have a different version of Unfinished Business, Setup offers to replace it and keeps the old one in a `Mods-backups` folder. If their Unfinished Business settings differ from the default settings that come with the mod, Setup asks whether to use the defaults. Their own settings are kept as a backup either way.
+- **By hand:** step 5 of `MANUAL INSTALL.txt` shows them how to load the default settings in the game.
+
+## Changing the Unfinished Business settings
+
+The DM Mod comes with default Unfinished Business settings that we've tested with it, and Setup gives every player those same settings. You can change them, but your changes may not have been tested with the DM Mod. If you run into a problem, say in your bug report that you changed them.
+
+If you change them, every player needs your new settings:
+1. **Change and export them:** start Solasta, press **Ctrl+F10** and open **Unfinished Business**. Make your changes. Then open its **Multiplayer** section, type a name in the box next to **Export** (it starts with your user name), and click **Export**.
+2. **Send the file:** click **Open exported settings folder**. Your settings are the `.xml` file with the name you typed (the folder is `Mods\SolastaUnfinishedBusiness\Settings` in your game folder). Send it to each player.
+3. **Players load it:** each player clicks **Open exported settings folder** on their own PC and puts your file there, clicks **Refresh**, clicks your file under **Load an exported setting**, and then restarts the game.
+4. **When players run Setup again** (for example for an update), it asks "Use the DM's Unfinished Business settings?" That question means the default settings that come with the mod. Tell them to answer **No** to keep yours.
 
 ## Check everyone is ready
 
