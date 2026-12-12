@@ -54,14 +54,14 @@ Setup checks what's already in your game folder before it changes anything. It m
 | Replace Unfinished Business? | You have a different version of Unfinished Business from the DM's. | **Yes.** Your old Unfinished Business folder is moved to `Mods-backups`, and your settings are carried over. |
 | Use the DM's Unfinished Business settings? | Your Unfinished Business settings are different from the default settings that come with the mod. | **Yes**, unless your DM has sent you their own settings. Your own settings are kept as a backup. |
 
+If you already have the same version of Unity Mod Manager or Unfinished Business, Setup leaves it alone.
+
 > [!IMPORTANT]
 > If you answer **No** to Setup's question **"Use the DM's Unfinished Business settings?"**, you can switch to the default settings later in the game:
 > 1. Start Solasta and press **Ctrl+F10**.
 > 2. Open **Unfinished Business**, then its **Multiplayer** section.
 > 3. Load the exported setting named **Pyrae** (the default settings). If your DM sent you their own settings file, put it in the folder that **Open exported settings folder** opens, click **Refresh**, and load theirs instead.
 > 4. Restart the game.
-
-If you already have the same version of Unity Mod Manager or Unfinished Business, Setup leaves it alone.
 
 ## Checking the download (optional)
 
