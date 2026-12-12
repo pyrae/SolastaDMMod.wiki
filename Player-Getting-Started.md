@@ -16,7 +16,7 @@ The mod comes as two downloads. You only need **one** of them:
 | `SolastaDMMod-<version>-Setup.zip` | **Recommended.** A normal Windows Setup wizard does everything for you in a minute or two. |
 | `SolastaDMMod-<version>-Manual-Install.zip` | You'd rather install by hand. It has a step-by-step guide (about 15 minutes). |
 
-`<version>` is the DM Mod's version number, for example `0.25.2`. Download it from the DM Mod's [Releases page](https://github.com/pyrae/SolastaDMMod/releases). Use the release your DM is using: your DM Mod version must always match the DM's.
+`<version>` is the DM Mod's version number, for example `0.25.2`. Download it from the DM Mod's [Releases page](https://github.com/pyrae/SolastaDMMod/releases). Use the release your DM is using: your DM Mod and Unfinished Business versions, and your Unfinished Business settings, must always match the DM's.
 
 ## Install with Setup (recommended)
 
@@ -31,7 +31,7 @@ The mod comes as two downloads. You only need **one** of them:
    - Use **Browse** to pick a different folder. Setup won't go on until the folder has `Solasta.exe` in it.
 7. **Click Install.** On a PC that has never had Solasta mods, Setup asks nothing and installs everything. If you already have mods, it may ask a question or two first. See [If you already use mods](#if-you-already-use-mods) below.
 8. **Finished.** Setup tells you what to check next.
-9. **Check it worked.** Start Solasta and press **Ctrl+F10**. That opens Unity Mod Manager's window inside the game. You should see **Unfinished Business** and **Solasta DM Mod**, both turned on. The DM Mod's version number must match your DM's exactly.
+9. **Check it worked.** Start Solasta and press **Ctrl+F10**. That opens Unity Mod Manager's window inside the game. You should see **Unfinished Business** and **Solasta DM Mod**, both turned on. The version numbers of both must match your DM's exactly.
 
 **If Setup says Windows won't let it write to your game folder:** this happens when the game is installed somewhere protected, such as `C:\Program Files (x86)`. Close Setup, right-click `SolastaDMMod-<version>-Setup.exe`, choose **Run as administrator**, and do the steps again. Setup hasn't changed anything when it stops like this.
 
@@ -74,7 +74,7 @@ Each download has a long code called a **checksum** (SHA-256). If even one byte 
 
 ## When your DM updates the mod
 
-Your DM Mod version must always match the DM's. When it changes, download the matching release, then:
+Your DM Mod and Unfinished Business versions must always match the DM's. When they change, download the matching release, then:
 - **Easiest:** run the new download's Setup the same way. It replaces the DM Mod and leaves everything that's already right alone.
 - **By hand:** follow the new download's guide. Or, if your DM says only the DM Mod changed, just replace the two files in your game's `Mods\SolastaDMMod` folder (`SolastaDMMod.dll` and `Info.json`) with the new ones from its `files\SolastaDMMod` folder.
 
