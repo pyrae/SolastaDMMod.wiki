@@ -20,7 +20,7 @@ I made the DM Mod, and this wiki, with a lot of help from AI. If anything seems 
 
 ### DM
 - **Practice mode:** in single player the DM tools work on your PC alone (except Pause), so you can learn them, or get your players' heroes ready, without anyone joining.
-- **Second monitor:** if you have two screens, move the DM toolbar, the DM menu and a copy of the combat log onto the second one. Your game screen stays clear for the map and the action, and the game's own combat log is hidden on your PC since its copy is on the second screen.
+- **Second monitor:** you can move the DM toolbar, the DM menu and a copy of the combat log onto the second one. Your game screen stays clear for the map and the action, and the game's own combat log is hidden on your PC since its copy is on the second screen.
 - **Spawn mobs:** bring in any monster, mid-fight or as an ambush, in plain sight or sneaking.
 - **Edit Spawn:** change a monster's size, color and effects, or save it as a new monster with your own stats.
 - **Party:** sideline heroes whose players are away, and your own DM placeholder.
