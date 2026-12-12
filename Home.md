@@ -59,7 +59,8 @@ I made the DM Mod, and this wiki, with a lot of help from AI. If anything seems 
 - **Unity Mod Manager 0.24.0 to 0.27.10.** Don't use a newer Unity Mod Manager; the mod needs 0.27.10 or older.  This is an Unfinished Business requirement. [Download](https://www.nexusmods.com/site/mods/21)
 - **Unfinished Business** (tested with 1.5.97.127): [download](https://github.com/EnderWiggin/SolastaUnfinishedBusiness/releases)
 
-***The DM Mod's downloads already include Unity Mod Manager 0.27.10 and Unfinished Business 1.5.97.127, so players don't need to fetch them separately. The links above are for anyone installing everything themselves.***
+> [!NOTE]
+> ***The DM Mod's downloads already include Unity Mod Manager 0.27.10 and Unfinished Business 1.5.97.127, so players don't need to fetch them separately. The links above are for anyone installing everything themselves.***
 
 ## Problems or questions
 
