@@ -67,7 +67,7 @@ If you already have the same version of Unity Mod Manager or Unfinished Business
 
 Each download has a long code called a **checksum** (SHA-256). If even one byte of the file changes, the checksum changes. The release notes on the Releases page list the checksum of each zip. Inside each zip, `CHECKSUMS.txt` lists the checksum of every file in it.
 
-1. Open the folder with the file in it. Hold **Shift**, right-click an empty spot and choose **Open PowerShell window here**. (Or click File Explorer's address bar, type `powershell` and press Enter.)
+1. Open the folder with the file in it. Hold **Shift**, right-click an empty spot and choose **Open PowerShell window here**. (Or click File Explorer's address bar, type `powershell.exe` and press Enter.)
 2. Type this, using the file's real name, and press Enter:
    `Get-FileHash ".\SolastaDMMod-<version>-Setup.zip"`
 3. Compare the long **Hash** with the one in the release notes. They must be exactly the same.
