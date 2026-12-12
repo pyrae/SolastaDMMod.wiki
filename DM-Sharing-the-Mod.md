@@ -57,4 +57,4 @@ Before the first session, ask each player to start Solasta, press **Ctrl+F10** a
 
 ## If a player has trouble
 
-Ask them to [file a bug report on GitHub](https://github.com/pyrae/SolastaDMMod/issues/new?template=bug_report.yml) (they need a free GitHub account), as [[Player: Getting started|Player-Getting-Started]] explains. The form asks for the details and lists the log files to attach.
+Point them to [If something goes wrong](Player-Getting-Started#if-something-goes-wrong) on the Player: Getting started page. It lists the checks to try first (matching versions and settings, no other mods, a full restart) and, if those don't help, how to file a bug report.
