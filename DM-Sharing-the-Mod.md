@@ -47,7 +47,4 @@ Before the first session, ask each player to start Solasta, press **Ctrl+F10** a
 
 ## If a player has trouble
 
-Ask them to send you:
-- a screenshot of any message Setup showed;
-- `Mods\SolastaDMMod\install-log.txt` from their game folder, which lists everything Setup did;
-- for problems during play, `Mods\SolastaDMMod\Logs\DmMod.log`, with what they were doing and roughly when.
+Ask them to [file a bug report on GitHub](https://github.com/pyrae/SolastaDMMod/issues/new?template=bug_report.yml) (they need a free GitHub account), as [[Player: Getting started|Player-Getting-Started]] explains. The form asks for the details and lists the log files to attach.
