@@ -55,7 +55,7 @@ I made the DM Mod, and this wiki, with a lot of help from AI. If anything seems 
 ## Requirements
 
 - *Solasta: Crown of the Magister*
-- **Solasta's DLCs (recommended):** Primal Calling, Lost Valley, Palace of Ice and Inner Strength. The *Lightbringers Edition* on Steam bundles the game with all of them. The DM Mod has only been tested with every DLC installed. From the game's code, we think players don't need any DLC, because in multiplayer the game shares the host's DLCs with everyone. We think the DM needs the DLCs their campaign uses. We haven't been able to test this. If you play with some DLCs missing, please tell us how it went in Discussions or Issues.
+- **Solasta's DLCs (recommended):** Primal Calling, Lost Valley, Palace of Ice and Inner Strength. The *Lightbringers Edition* on Steam bundles the game with all of them. The DM Mod has only been tested with every DLC installed. From the game's code, we think players don't need any DLC, because in multiplayer the game shares the host's (DM's) DLCs with everyone. We think the DM needs the DLCs their campaign uses. We haven't been able to test this. If you play with some DLCs missing, please tell us how it went in Discussions or Issues.
 - **Unity Mod Manager 0.24.0 to 0.27.10.** Don't use a newer Unity Mod Manager; the mod needs 0.27.10 or older. [Download](https://www.nexusmods.com/site/mods/21)
 - **Unfinished Business** (tested with 1.5.97.127): [download](https://github.com/EnderWiggin/SolastaUnfinishedBusiness/releases)
 
