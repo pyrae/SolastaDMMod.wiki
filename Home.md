@@ -48,7 +48,7 @@ I made the DM Mod, and this wiki, with a lot of help from AI. If anything seems 
 ## Some Special Rules...
 - **The host is the DM.** Whoever hosts the multiplayer room is the DM for that session. Only the DM can save. If the DM leaves, everyone goes back to the main menu.
 - **The DM sidelines a placeholder character.** The game makes the DM bring at least one character into the game. It's only a placeholder for the DM, so the DM sidelines it (takes it out of play) in the DM menu's **Party** tab. See [DM: Getting started](DM-Getting-Started).
-- **Everyone needs the mod.** The DM and every player need the same version of the DM Mod, plus Solasta (all DLCs recommended), Unity Mod Manager **0.24.0 to 0.27.10** and the Unfinished Business mod (see Requirements below). One download, with a Setup wizard, installs all of the mods. See [Player: Getting started](Player-Getting-Started).
+- **Everyone needs the mod.** The DM and every player need the same version of the DM Mod, plus Solasta (all DLCs recommended), Unity Mod Manager **0.24.0 to 0.27.10** and the Unfinished Business mod (see Requirements below). For simplicity and ease of use we created one download, with a Setup wizard, that installs all of the mods required. See [Player: Getting started](Player-Getting-Started).
 - **Full DM tools in multiplayer; practice mode in single player.** In single player the DM tools work on your PC alone, except Pause. See [DM: Practice mode](DM-Practice-Mode).
 - Has not been tested with other mods. Not compatible with mods that install their own winhttp.dll.
 
