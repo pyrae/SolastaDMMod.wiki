@@ -33,7 +33,7 @@ I made the DM Mod, and this wiki, with a lot of help from AI. If anything seems 
 - **Time:** move the clock forward.
 - **Notes/Marks:** put notes and colored marks on the map, for you or for the players.
 - **Travel:** run road encounters on the campaign map, with the players voting.
-- **Pause:** stop the game for everyone while you describe what happens.
+- **Pause:** stop the game for everyone while you narrate what happens or the scene.
 - **Fog view:** see through the fog of war on your screen only, or reset the fog so the whole map is unexplored again for everyone.
 - **Surprise choice:** when monsters spot the party, decide who is surprised, let the game decide, or stop the fight before it starts.
 - **DM cues:** hidden spots in your campaign that pause the game when the party reaches them.
