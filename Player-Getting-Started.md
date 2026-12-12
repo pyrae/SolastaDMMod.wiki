@@ -1,6 +1,6 @@
 # Player: Getting started
 
-Welcome! You're joining a game of *Solasta* run by a live Dungeon Master (DM). The DM hosts the game, and you join it like any other multiplayer game. This page gets you set up.
+What you need to know to join a game of *Solasta* run by a live Dungeon Master (DM). The DM hosts the game, and you join it like any other multiplayer game. This page gets you set up.
 
 ## What you'll need
 
