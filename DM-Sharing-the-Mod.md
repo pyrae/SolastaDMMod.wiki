@@ -45,7 +45,7 @@ If you change them, every player needs your new settings:
 
 ## Check everyone is ready
 
-Before the first session, ask each player to start Solasta, press **Ctrl+F10** and read out the versions next to **Unfinished Business** and **Solasta DM Mod**. Both must match yours exactly.
+Before the first session, ask each player to start Solasta, press **Ctrl+F10** and share the versions next to **Unfinished Business** and **Solasta DM Mod**. Both must match yours exactly.
 
 ## When you update the mod
 
