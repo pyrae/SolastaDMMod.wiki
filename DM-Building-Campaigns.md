@@ -9,10 +9,6 @@ A DM cue pauses the game when the party reaches a spot, so you can step in and d
 3. Set the lore format to **Top Header**.
 4. **Put it where the party will actually walk.** A long strip they'll cross when the thing comes into view works well, or a square every character has to pass. For something that happens near an object, one square right in front of it is enough.
 
-## Resting
-- The rest button only gives a **short** rest.
-- For a **long** rest the party needs a **Long Rest Bed** or a **Campfire**. Place one wherever the party should be able to long-rest. (As DM you can also start a long rest from the Rest votes panel at any time.)
-
 ## Exits
 - To leave an area, the whole party must stand in the exit zone. The DM Mod makes exit zones bigger automatically.
 - Put an **Exit to Campaign Map** right where its road or path ends, with the path running up to it.
