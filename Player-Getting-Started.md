@@ -54,7 +54,7 @@ Setup checks what's already in your game folder before it changes anything. It m
 | Replace Unfinished Business? | You have a different version of Unfinished Business from the DM's. | **Yes.** Your old Unfinished Business folder is moved to `Mods-backups`, and your settings are carried over. |
 | Use the DM's Unfinished Business settings? | Your Unfinished Business settings are different from the default settings that come with the mod. | **Yes**, unless your DM has sent you their own settings. Your own settings are kept as a backup. |
 
-If you answer **No** to the settings question, you can switch to the default settings later in the game:
+If you answer **No** to Setup's question **"Use the DM's Unfinished Business settings?"**, you can switch to the default settings later in the game:
 1. Start Solasta and press **Ctrl+F10**.
 2. Open **Unfinished Business**, then its **Multiplayer** section.
 3. Load the exported setting named **Pyrae** (the default settings). If your DM sent you their own settings file, put it in the folder that **Open exported settings folder** opens, click **Refresh**, and load theirs instead.
@@ -94,7 +94,7 @@ Tick both if you want Solasta back the way it was before. The DM Mod's logs are 
 - **The mods aren't listed in Ctrl+F10, or Ctrl+F10 does nothing:** run Setup again and check the game folder on the Game folder page.
 - **Before you report a problem, check these:**
   - **Versions match:** in **Ctrl+F10**, the versions next to **Unfinished Business** and **Solasta DM Mod** must be exactly the same as your DM's. If they aren't, download the release your DM is using and run Setup again.
-  - **Settings match:** use the same Unfinished Business settings as your DM: the default ones that come with the mod, unless your DM sent you their own. If you answered No to that question in Setup, see "If you answer No to the settings question" above.
+  - **Settings match:** use the same Unfinished Business settings as your DM: the default ones that come with the mod, unless your DM sent you their own. If you answered No to Setup's question "Use the DM's Unfinished Business settings?", see [If you already use mods](#if-you-already-use-mods) above.
   - **No other mods:** only **Unfinished Business** and **Solasta DM Mod** should be turned on in Ctrl+F10. The DM Mod hasn't been tested with other mods, and mods that install their own `winhttp.dll` don't work with it.
   - **Restart fully:** after any update, quit Solasta completely and start it again. Reloading a save isn't enough.
 - **Anything else:** [file a bug report on GitHub](https://github.com/pyrae/SolastaDMMod/issues/new?template=bug_report.yml) (you need a free GitHub account). Attach what fits your problem:
