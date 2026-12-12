@@ -1,6 +1,6 @@
 # DM: Sharing the mod with your players
 
-Every player needs **exactly the same version** of the DM Mod as you. The mod comes as two ready-made downloads, and each holds everything a player needs except the game itself:
+Every player needs **exactly the same versions** of the DM Mod and Unfinished Business as you, and the same Unfinished Business settings. The mod comes as two ready-made downloads, and each holds everything a player needs except the game itself:
 
 | Download | What's in it |
 |---|---|
