@@ -7,7 +7,7 @@ The box also shows the **time in the game world**, for example `PC Menu | Day 3 
 ## Rolls tab
 
 - **When the DM asks you to roll**, for example a Perception check or a saving throw, the PC Menu opens on this tab so you don't miss it.
-- **Sometimes the DM rolls for you in secret.** You'll see **"DM - Rolling..."** on screen and in the combat log, but not the result. That's normal; the DM will tell you what happens.
+- **Sometimes the DM rolls for you in secret.** You'll see **"DM - Rolling..."** on screen and in the combat log, but not the result.
 - **Dice roller:** roll any dice yourself, any time.
 
 ## Notes/Marks tab
