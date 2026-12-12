@@ -16,7 +16,7 @@ If you'd rather install the parts yourself: Unity Mod Manager **0.24.0 to 0.27.1
 
 There are two kinds of update, and they work differently:
 1. **A new version of the DM Mod** (new tools, fixes). Nothing of the mod is stored in your saves; it's loaded from the game's `Mods` folder when the game starts. So install the new version on every PC (see [[Sharing the mod with players|DM-Sharing-the-Mod]]), restart the game completely, and keep playing from your existing save. No new campaign needed.
-2. **Changes to your campaign in the Dungeon Maker** (maps, custom monsters, items, characters). Every save keeps its own copy of the campaign, so these changes don't reach an adventure in progress by themselves. Follow the steps in [[Making a change to the Dungeon Maker map mid-adventure|DM-Building-Campaigns#making-a-change-to-the-dungeon-maker-map-mid-adventure]].
+2. **Changes to your campaign in the Dungeon Maker** (maps, custom monsters, items, characters). Every save keeps its own copy of the campaign, so these changes don't reach an adventure in progress by themselves. Follow the steps in [[Making a change to the Campaign mid-adventure|DM-Building-Campaigns#making-a-change-to-the-campaign-mid-adventure]].
 
 Either way, your map notes and marks, and the monsters you saved in **Edit Spawn**, carry on.
 
