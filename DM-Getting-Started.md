@@ -54,4 +54,4 @@ The toolbar, the DM menu and a copy of the combat log move to your second screen
 
 ## Problems?
 
-Found a bug, or have an idea for a new feature? [Tell us on GitHub](https://github.com/pyrae/SolastaDMMod/issues/new/choose) and pick **Bug report** or **Feature request**. Questions, and ideas you'd like to talk over first, go to [Discussions](https://github.com/pyrae/SolastaDMMod/discussions).
+Before reporting a bug, try the checks in [If something goes wrong](Player-Getting-Started#if-something-goes-wrong). Found a bug, or have an idea for a new feature? [Tell us on GitHub](https://github.com/pyrae/SolastaDMMod/issues/new/choose) and pick **Bug report** or **Feature request**. Questions, and ideas you'd like to talk over first, go to [Discussions](https://github.com/pyrae/SolastaDMMod/discussions).
