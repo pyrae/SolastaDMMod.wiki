@@ -4,6 +4,10 @@ A Unity Mod Manager mod for *Solasta: Crown of the Magister* that lets one perso
 
 **Latest version:** 0.26.4 beta (the "practice mode" update). Changes in each version: [Version history](Version-History).
 
+## A note from Pyrae
+
+I made the DM Mod, and this wiki, with a lot of help from AI. If anything seems off, in the mod or in these pages, please let me know: [open an issue](https://github.com/pyrae/SolastaDMMod/issues/new/choose) or post in [Discussions](https://github.com/pyrae/SolastaDMMod/discussions).
+
 ## Pick your section
 
 | I am... | Start here |
@@ -59,7 +63,7 @@ The DM Mod's downloads already include Unity Mod Manager 0.27.10 and Unfinished 
 
 ## Problems or questions
 
-Found a bug? [Report it on GitHub](https://github.com/pyrae/SolastaDMMod/issues/new/choose): the form asks for the details and log files that help fix it (you need a free GitHub account). Questions and ideas go to [Discussions](https://github.com/pyrae/SolastaDMMod/discussions).
+Found a bug, or have an idea for a new feature? [Tell us on GitHub](https://github.com/pyrae/SolastaDMMod/issues/new/choose) and pick **Bug report** or **Feature request**. Each form asks for the details we need, and the bug report also asks for the log files that help fix it (you need a free GitHub account). Questions, and ideas you'd like to talk over first, go to [Discussions](https://github.com/pyrae/SolastaDMMod/discussions).
 
 ## Credits
 
