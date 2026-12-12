@@ -9,7 +9,7 @@ Playing with a live DM feels a bit like a tabletop game. The DM can step in at a
 
 ## "Somethings Up... - DM"
 
-Sometimes the game pauses on its own and shows a banner saying **Somethings Up... - DM**. That means the party has walked into a spot the DM set up in advance. Wait a moment; the DM will describe what's going on.
+Sometimes the game pauses on its own and shows a banner saying **Somethings Up... - DM**. That means the party has walked into a spot the DM set up in advance. Wait a moment.
 
 ## The DM can roll for you
 
