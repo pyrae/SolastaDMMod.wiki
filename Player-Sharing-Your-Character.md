@@ -25,4 +25,4 @@ Send that one **`.chr` file** however your group shares files: an email attachme
 - Don't change your hero after you've sent it. If you do, send the new file again.
 
 ## 5. Join the game
-When the DM is ready, join the DM's multiplayer game. Your hero will be in the party, and you'll play them.
+When the DM is ready, join the DM's multiplayer game. Your hero will be in the party.
