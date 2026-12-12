@@ -31,7 +31,7 @@ Windows will warn them about Setup ("Windows protected your PC") because it isn'
 
 Players don't need to remove anything first:
 - **With Setup:** if they have a different version of Unfinished Business, Setup offers to replace it and keeps the old one in a `Mods-backups` folder. If their Unfinished Business settings differ from the default settings that come with the mod, Setup asks whether to use the defaults. Their own settings are kept as a backup either way.
-- **By hand:** step 5 of `MANUAL INSTALL.txt` shows them how to load the default settings in the game.
+- **With Manual Install:** step 5 of `MANUAL INSTALL.txt` shows them how to load the default settings in the game.
 
 ## Changing the Unfinished Business settings
 
