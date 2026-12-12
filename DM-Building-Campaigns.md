@@ -38,7 +38,7 @@ Separate the parts with commas; use only the ones you need. Players never see th
 
 The easiest way to find a look you like is the DM menu's **Edit Spawn** tab: try it on a monster in a game, and the tab shows the matching tag (**Look tag:** ...) that you can copy into the Dungeon Maker. See [[DM menu tabs|DM-Menu-Tabs]].
 
-## Making a change to the Dungeon Maker map mid-adventure
+## Making a change to the Campaign mid-adventure
 Every save keeps its own copy of the campaign, and multiplayer games always use the copy inside the save. That covers everything in the campaign file: maps, custom monsters (and their look tags), items, characters, loot. So when you change your campaign after people have started playing, do this to bring the changes into their adventure:
 1. In the Dungeon Maker, raise the campaign's **Version** number.
 2. Load the save in **single player** and choose **From Disk** when asked. (The game only offers this in single player.)
