@@ -45,7 +45,7 @@ If you have two screens, you can move your DM tools off the game screen:
 
 The toolbar, the DM menu and a copy of the combat log move to your second screen. The map and banners stay on the main screen.
 
-## Where next
+## Next
 
 - [[DM menu tabs|DM-Menu-Tabs]]: everything in the DM menu
 - [[Always-on tools|DM-Always-On-Tools]]: pause, fog view, zoom, surprise (including "no fight"), DM cues, the combat log
