@@ -4,11 +4,11 @@ As the DM you host the game. Your players join, and you get a set of tools to ru
 
 ## Set up your PC
 
-1. **Have Solasta's DLCs installed (recommended):** Primal Calling, Lost Valley, Palace of Ice and Inner Strength. (The *Lightbringers Edition* on Steam includes them all.) The DM Mod has only been tested with every DLC installed. We think you need the DLCs your campaign uses, and that your players don't need any, but we haven't been able to test that. If you try it, please tell us how it went.
+1. **Have Solasta's DLCs installed (recommended):** Primal Calling, Lost Valley, Palace of Ice and Inner Strength. (The *Lightbringers Edition* on Steam includes them all.) The DM Mod has only been tested with every DLC installed. We think players don't need any DLC, because in multiplayer the game shares the host's (DM's) DLCs, but we haven't been able to test that. If you try it, please tell us how it went.
 2. **Install the mod with the same download your players use.** The Setup download installs Unity Mod Manager 0.27.10, Unfinished Business, the DM Mod and the Unfinished Business settings in one go. The steps are the same as for a player: see [[Player: Getting started|Player-Getting-Started]]. To get the downloads, see [[Sharing the mod with players|DM-Sharing-the-Mod]].
-3. **Get your players set up** with the exact same version. See [[Sharing the mod with players|DM-Sharing-the-Mod]].
+3. **Get your players set up** with exactly the same versions of the DM Mod and Unfinished Business, and the same Unfinished Business settings. See [[Sharing the mod with players|DM-Sharing-the-Mod]].
 
-If you'd rather install the parts yourself: Unity Mod Manager **0.24.0 to 0.27.10** from [Nexus Mods](https://www.nexusmods.com/site/mods/21) (newer versions don't work with the DM Mod), and Unfinished Business from its [releases page on GitHub](https://github.com/EnderWiggin/SolastaUnfinishedBusiness/releases) (tested with version 1.5.97.127). Then follow `MANUAL INSTALL.txt` in the Manual-Install download from step 4.
+If you'd rather install the parts yourself: Unity Mod Manager **0.24.0 to 0.27.10** from [Nexus Mods](https://www.nexusmods.com/site/mods/21) (newer versions don't work with Unfinished Business), and Unfinished Business from its [releases page on GitHub](https://github.com/EnderWiggin/SolastaUnfinishedBusiness/releases) (tested with version 1.5.97.127). Then follow `MANUAL INSTALL.txt` in the Manual-Install download from step 4.
 
 **After every update:** install the new version on your PC, send your players the link to the new release, and have everyone restart the game completely. Reloading a save isn't enough.
 
@@ -21,7 +21,7 @@ There are two kinds of update, and they work differently:
 Either way, your map notes and marks, and the monsters you saved in **Edit Spawn**, carry on.
 
 ## Before your first session
-- **Practice on your own.** Load any game in single player and the DM tools work on your PC alone (except Pause). See [[Practice mode|DM-Practice-Mode]].
+- **Practice on your own.** Load any game in single player and the DM tools work on your PC alone (a few things work only in multiplayer). See [[Practice mode|DM-Practice-Mode]].
 - **Get your players' heroes ready.** While you set up the campaign with their heroes in single player, use the DM menu to hand out starting gear or make other changes. See [[Starting a campaign with your players' heroes|DM-Starting-a-Campaign]].
 
 ## Run a session
@@ -35,7 +35,7 @@ Either way, your map notes and marks, and the monsters you saved in **Edit Spawn
 Good to know:
 - **Only you can save** the game.
 - **If you leave, the session ends** and players go back to the main menu.
-- **Pause works in multiplayer only.** Everything else also works in single player; see [[Practice mode|DM-Practice-Mode]].
+- **A few things work only in multiplayer**, such as Pause. See [What only works in multiplayer](DM-Practice-Mode#what-only-works-in-multiplayer).
 
 ## Using a second monitor (optional)
 
