@@ -6,7 +6,7 @@ Welcome! You're joining a game of *Solasta* run by a live Dungeon Master (DM). T
 
 | What | What it is |
 |---|---|
-| ***Solasta: Crown of the Magister*** **with all of its DLCs** | The game itself, plus its four expansions: Primal Calling, Lost Valley, Palace of Ice and Inner Strength. The *Lightbringers Edition* on Steam includes all of them. The DM Mod has only been tested with every DLC installed. |
+| ***Solasta: Crown of the Magister*** **(all DLCs recommended)** | The game itself. Its four DLCs are Primal Calling, Lost Valley, Palace of Ice and Inner Strength; the *Lightbringers Edition* on Steam includes all of them. The DM Mod has only been tested with every DLC installed. We think players don't need them, because the game shares the DM's DLCs in multiplayer, but we haven't been able to test that. If you try it, please tell us how it went. |
 | **The DM Mod download** | Everything else comes in one download: **Unity Mod Manager** (a small program that loads mods into Solasta), **Unfinished Business** (a popular Solasta mod that the DM Mod is built on), the **DM Mod** itself, and the **DM's Unfinished Business settings**, so everyone plays with the same options. |
 
 The mod comes as two downloads. You only need **one** of them:

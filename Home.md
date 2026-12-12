@@ -2,7 +2,7 @@
 
 A Unity Mod Manager mod for *Solasta: Crown of the Magister* that lets one person run a multiplayer game as a live Dungeon Master (DM). The DM can pause the game, spawn monsters and change how they look and fight, cast spells, give items, roll checks for the heroes, move time forward, run travel encounters, put notes and colored marks on the map, and more. Every DM action stays in sync on every player's PC. With a second monitor, the DM's tools move off the game screen entirely, leaving it clear for the map and the action.
 
-**Latest version:** 0.26.3 beta (the "practice mode" update). Changes in each version: [Version history](Version-History).
+**Latest version:** 0.26.4 beta (the "practice mode" update). Changes in each version: [Version history](Version-History).
 
 ## Pick your section
 
@@ -44,14 +44,14 @@ A Unity Mod Manager mod for *Solasta: Crown of the Magister* that lets one perso
 ## Some Special Rules...
 - **The host is the DM.** Whoever hosts the multiplayer room is the DM for that session. Only the DM can save. If the DM leaves, everyone goes back to the main menu.
 - **The DM sidelines a placeholder character.** The game makes the DM bring at least one character into the game. It's only a placeholder for the DM, so the DM sidelines it (takes it out of play) in the DM menu's **Party** tab. See [DM: Getting started](DM-Getting-Started).
-- **Everyone needs the mod.** The DM and every player need the same version of the DM Mod, plus all of Solasta's DLCs, Unity Mod Manager **0.24.0 to 0.27.10** and the Unfinished Business mod (see Requirements below). One download, with a Setup wizard, installs all of the mods. See [Player: Getting started](Player-Getting-Started).
+- **Everyone needs the mod.** The DM and every player need the same version of the DM Mod, plus Solasta (all DLCs recommended), Unity Mod Manager **0.24.0 to 0.27.10** and the Unfinished Business mod (see Requirements below). One download, with a Setup wizard, installs all of the mods. See [Player: Getting started](Player-Getting-Started).
 - **Full DM tools in multiplayer; practice mode in single player.** In single player the DM tools work on your PC alone, except Pause. See [DM: Practice mode](DM-Practice-Mode).
 - Has not been tested with other mods. Not compatible with mods that install their own winhttp.dll.
 
 ## Requirements
 
 - *Solasta: Crown of the Magister*
-- **All of Solasta's DLCs:** Primal Calling, Lost Valley, Palace of Ice and Inner Strength. The *Lightbringers Edition* on Steam bundles the game with all of them. The DM Mod was built and tested only with every DLC installed; without them it hasn't been tested.
+- **Solasta's DLCs (recommended):** Primal Calling, Lost Valley, Palace of Ice and Inner Strength. The *Lightbringers Edition* on Steam bundles the game with all of them. The DM Mod has only been tested with every DLC installed. From the game's code, we think players don't need any DLC, because in multiplayer the game shares the host's DLCs with everyone. We think the DM needs the DLCs their campaign uses. We haven't been able to test this. If you play with some DLCs missing, please tell us how it went in Discussions or Issues.
 - **Unity Mod Manager 0.24.0 to 0.27.10.** Don't use a newer Unity Mod Manager; the mod needs 0.27.10 or older. [Download](https://www.nexusmods.com/site/mods/21)
 - **Unfinished Business** (tested with 1.5.97.127): [download](https://github.com/EnderWiggin/SolastaUnfinishedBusiness/releases)
 
