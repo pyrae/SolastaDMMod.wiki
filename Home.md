@@ -76,4 +76,4 @@ The DM Mod is not affiliated with or endorsed by the authors of Unfinished Busin
 
 ## Support the mod
 
-The DM Mod is free. If you'd like to support it, you can leave a tip on [Ko-fi](https://ko-fi.com/pyrae).
+The DM Mod is free. If you'd like to support it, please leave a tip on [Ko-fi](https://ko-fi.com/pyrae).
