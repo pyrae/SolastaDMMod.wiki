@@ -87,11 +87,16 @@ It always removes the DM Mod. It also offers two boxes, both unticked:
 - **Also remove Unfinished Business (including its settings)**
 - **Also remove Unity Mod Manager**
 
-Tick both if you want Solasta back the way it was before. The DM Mod's logs are kept, in case your DM needs them.
+Tick both if you want Solasta back the way it was before. The DM Mod's logs are kept, in case you need them for a bug report.
 
 ## If something goes wrong
 
 - **The mods aren't listed in Ctrl+F10, or Ctrl+F10 does nothing:** run Setup again and check the game folder on the Game folder page.
+- **Before you report a problem, check these:**
+  - **Versions match:** in **Ctrl+F10**, the versions next to **Unfinished Business** and **Solasta DM Mod** must be exactly the same as your DM's. If they aren't, download the release your DM is using and run Setup again.
+  - **Settings match:** use the DM's Unfinished Business settings. If you answered No to that question in Setup, see "If you answer No to the settings question" above.
+  - **No other mods:** only **Unfinished Business** and **Solasta DM Mod** should be turned on in Ctrl+F10. The DM Mod hasn't been tested with other mods, and mods that install their own `winhttp.dll` don't work with it.
+  - **Restart fully:** after any update, quit Solasta completely and start it again. Reloading a save isn't enough.
 - **Anything else:** [file a bug report on GitHub](https://github.com/pyrae/SolastaDMMod/issues/new?template=bug_report.yml) (you need a free GitHub account). Attach what fits your problem:
   - **Setup stopped with a message:** a screenshot of the message.
   - **Setup finished but something isn't right:** the file `Mods\SolastaDMMod\install-log.txt` from your game folder. Setup writes everything it did there.
@@ -111,4 +116,4 @@ Tick both if you want Solasta back the way it was before. The DM Mod's logs are 
 
 ## Problems?
 
-Found a bug? [Report it on GitHub](https://github.com/pyrae/SolastaDMMod/issues/new/choose). Questions and ideas: [Discussions](https://github.com/pyrae/SolastaDMMod/discussions).
+Found a bug, or have an idea for a new feature? [Tell us on GitHub](https://github.com/pyrae/SolastaDMMod/issues/new/choose) and pick **Bug report** or **Feature request**. Questions, and ideas you'd like to talk over first, go to [Discussions](https://github.com/pyrae/SolastaDMMod/discussions).
