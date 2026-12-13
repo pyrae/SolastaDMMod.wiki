@@ -11,7 +11,7 @@ The toolbar appears on your screen whenever you're on a map. You can drag it aro
 | **Fog** | Lets you see through the fog of war |
 | **Pause / Resume** | Pauses or resumes the game for everyone (multiplayer only) |
 | **End turn** | Ends the current turn (combat only; shows on a second row) |
-| **Skip turn** | Skips the current turn; the turn order marks it as skipped (combat only; shows on a second row) |
+| **Skip turn** | Click a character to skip its next turn; the turn order marks it until then (combat only; shows on a second row) |
 
 ## Keyboard shortcuts
 
