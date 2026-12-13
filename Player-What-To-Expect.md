@@ -29,7 +29,7 @@ The DM can ask you to make a roll, or roll for your hero in secret. A secret rol
 
 ## Leaving an area
 
-To leave an area, **everyone in the party** has to stand in the exit zone together. The DM Mod makes exit zones bigger than normal so a full party fits.
+To leave an area, **everyone in the party** has to stand in the exit zone together. In Dungeon Maker campaigns, the DM Mod makes exit zones bigger than normal so a full party fits.
 
 ## If everyone goes down
 
