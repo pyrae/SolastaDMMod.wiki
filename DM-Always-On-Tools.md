@@ -23,14 +23,14 @@ When monsters spot the party and a fight is about to start, the game pauses and 
 - **No fight - make them wary**: no fight starts. The monsters become wary: they won't attack, but if the party attacks them, their group fights back. Use it when monsters you placed with "no fight yet" spot the party and you want a conversation instead of a battle.
 
 ## End or skip a turn
-In combat, use **End turn** or **Skip turn** on the toolbar.
+In combat, use **End turn** or **Skip turn** on the toolbar. The Control tab can also skip a character's next turn or change the turn order.
 
 ## Party wipe
 If the whole party goes down, the game pauses instead of showing "game over", and you decide what happens. Multiplayer only; in practice mode the game's own "game over" rules apply.
 
 ## DM cues
 A DM cue is a hidden spot you place in your campaign with the Dungeon Maker. When the party walks onto one, the game pauses for everyone so you can describe what happens.
-- **You** see the cue's name, for example "Campfires - DM".
+- **You** see the cue's name, for example "PAUSED - Campfires - DM".
 - **Players** see "Somethings Up... - DM" (you can change the first part in Settings).
 
 In practice mode (single player), cues don't pause the game.
@@ -45,7 +45,7 @@ Your PC saves a running record of the adventure as a text file, so you can look 
 - **Loading an older save** removes everything after that point, so the file always tells one story.
 
 ## Bigger exits
-To leave an area, the whole party has to stand in the exit zone. The DM Mod makes exit zones at least 6 x 6 squares so everyone fits.
+To leave an area, the whole party has to stand in the exit zone. The DM Mod makes the exits you place in the Dungeon Maker (Exit, Exit (Multiple) and Exit to Campaign Map) at least 6 x 6 squares so everyone fits.
 
 ## Troubleshooting log
 If something goes wrong, the mod writes details to `Mods\SolastaDMMod\Logs\DmMod.log`. Before reporting a bug, try the checks in [If something goes wrong](Player-Getting-Started#if-something-goes-wrong); then send this file along with your bug report.
