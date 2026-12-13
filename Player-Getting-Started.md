@@ -14,7 +14,7 @@ The mod comes as two downloads. You only need **one** of them:
 | Download | Use it if... |
 |---|---|
 | `SolastaDMMod-<version>-Setup.zip` | **Recommended.** A normal Windows Setup wizard does everything for you in a minute or two. |
-| `SolastaDMMod-<version>-Manual-Install.zip` | You'd rather install by hand. It has a step-by-step guide (about 15 minutes). |
+| `SolastaDMMod-<version>-Manual-Install.zip` | You'd rather use Manual Install. It has a step-by-step guide (about 15 minutes). |
 
 `<version>` is the DM Mod's version number, for example `0.25.2`. Download it from the DM Mod's [Releases page](https://github.com/pyrae/SolastaDMMod/releases). Use the release your DM is using: your DM Mod and Unfinished Business versions, and your Unfinished Business settings, must always match the DM's.
 
@@ -37,7 +37,7 @@ The mod comes as two downloads. You only need **one** of them:
 
 Setup never deletes your files. Anything it replaces is kept as a backup next to the original, or in a `Mods-backups` folder in your game folder.
 
-## Install by hand
+## Install with Manual Install
 
 1. Download the **Manual-Install** zip and unzip it (right-click → **Extract All**).
 2. Open **MANUAL INSTALL.txt** in the unzipped folder and follow its steps in order.
@@ -76,7 +76,7 @@ Each download has a long code called a **checksum** (SHA-256). If even one byte 
 
 Your DM Mod and Unfinished Business versions must always match the DM's. When they change, download the matching release, then:
 - **Easiest:** run the new download's Setup the same way. It replaces the DM Mod and leaves everything that's already right alone.
-- **By hand:** follow the new download's guide. Or, if your DM says only the DM Mod changed, just replace the two files in your game's `Mods\SolastaDMMod` folder (`SolastaDMMod.dll` and `Info.json`) with the new ones from its `files\SolastaDMMod` folder.
+- **With Manual Install:** follow the new download's guide. Or, if your DM says only the DM Mod changed, just replace the two files in your game's `Mods\SolastaDMMod` folder (`SolastaDMMod.dll` and `Info.json`) with the new ones from its `files\SolastaDMMod` folder.
 
 Then **restart Solasta completely**, and check the version in **Ctrl+F10**. Different versions can make the game go out of sync, so always update before a session.
 
