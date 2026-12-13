@@ -8,7 +8,7 @@ The toolbar appears on your screen whenever you're on a map. You can drag it aro
 |---|---|
 | **DM menu** | Opens the DM menu. See [DM menu tabs](DM-Menu-Tabs) |
 | **Control** | Lets you take over a monster by clicking it |
-| **Fog** | Lets you see through the fog of war (only on your screen) |
+| **Fog** | Lets you see through the fog of war |
 | **Pause / Resume** | Pauses or resumes the game for everyone (multiplayer only) |
 | **End turn** | Ends the current turn (combat only; shows on a second row) |
 | **Skip turn** | Skips the current turn; the turn order marks it as skipped (combat only; shows on a second row) |
