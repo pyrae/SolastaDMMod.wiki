@@ -13,8 +13,6 @@ The toolbar appears on your screen whenever you're on a map. You can drag it aro
 
 During combat a second row appears with **End turn** (ends the current turn) and **Skip turn** (skips it; the turn order marks it as skipped).
 
-Clicking on the toolbar or the DM menu never clicks through to the game behind it.
-
 ## Keyboard shortcuts
 
 | Keys | What it does |
