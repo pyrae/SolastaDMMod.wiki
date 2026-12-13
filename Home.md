@@ -6,7 +6,7 @@ A Unity Mod Manager mod for *Solasta: Crown of the Magister* that lets one perso
 
 ## A note from Pyrae
 
-I made the DM Mod, and this wiki, with a lot of help from AI. If anything seems off, in the mod or in these pages, please let me know: [open an issue](https://github.com/pyrae/SolastaDMMod/issues/new/choose) or post in [Discussions](https://github.com/pyrae/SolastaDMMod/discussions).
+I made the DM Mod, and this wiki, with a lot of help from AI. If anything seems off, in the mod or in these pages, please let me know: [open an issue](https://github.com/pyrae/SolastaDMMod/issues/new/choose) or post in [Discussions](https://github.com/pyrae/SolastaDMMod/discussions). Also, as I worked on the wiki, I often kept more of the AI's wording than I cut, because I'd rather explain too much than too little.
 
 ## Pick your section
 
