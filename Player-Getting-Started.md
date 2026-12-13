@@ -88,7 +88,7 @@ It always removes the DM Mod. It also offers two boxes, both unticked:
 - **Also remove Unfinished Business (including its settings)**
 - **Also remove Unity Mod Manager**
 
-Tick both if you want Solasta back the way it was before. The DM Mod's logs are kept, in case you need them for a bug report.
+Tick both if you want Solasta back the way it was before. The DM Mod's Logs folder is kept, in case you need it for a bug report (Setup's install-log.txt is removed).
 
 ## If something goes wrong
 
