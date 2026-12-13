@@ -10,7 +10,7 @@ The tabs, in order: **Spawn mobs, Edit Spawn, Party, Cast spell, Traps, Teleport
 
 ## Spawn mobs: bring in monsters
 Pick any monster in the game (or any custom monster from your campaign, including the ones you saved in **Edit Spawn**), choose how many, and click where they appear. Hover over a monster in the list to see its stats; monsters with a changed look are tagged **look**, and monsters you made in Edit Spawn are tagged **saved in Edit Spawn**.
-- **Place all** puts the group around one spot; **One at a time** lets you click a spot for each monster.
+- **Place all on map** puts the group around one spot; **Place one at a time** lets you click a spot for each monster.
 - **How the fight starts:** a normal start, **party surprised**, **monsters surprised**, or **no fight yet**. With no fight yet, the monsters just stand there until someone notices them, and you can also have them appear **hidden (sneaking)**.
 
 **Finding a monster:** type part of its name in **Search**, or narrow the list with the filters:
@@ -41,7 +41,7 @@ Saved monsters live in your campaign inside every save, so players get them auto
 **Use it to:** make a giant rat king, a blue-tinted ice kobold, a ghostly wolf, or quickly fix a monster whose attack hits too hard. (You can also set looks in the Dungeon Maker itself: see [[Building campaigns for the mod|DM-Building-Campaigns]].)
 
 ## Party: sideline heroes
-"Sidelining" takes a hero out of play without deleting them. They disappear from the map, skip fights, can't be hurt and earn no experience, until you bring them back with **Return and place...**, and you click where they reappear.
+"Sidelining" takes a hero out of play without deleting them. They disappear from the map, skip fights, can't be hurt and earn no experience, until you bring them back: **Return where they were** puts them back where they left, and **Return and place...** lets you click where they reappear. Sidelining works outside combat only.
 
 **Use it to:** park your own DM placeholder hero at the start of every session, or set aside the hero of a player who couldn't make it tonight.
 
@@ -81,7 +81,9 @@ When you **release** a monster, you decide what it becomes:
 - **Wary:** it won't start a fight, but if the party attacks, its group turns hostile and fights back.
 - **Join party:** it becomes a **companion** played by a player you choose: a pet, a charmed beast, a hired guard, a tamed wolf, a friendly goblin guide. You can remove it from the party later (and take it back yourself if you like).
 
-The tab also lists the **monsters in the party** (and who plays each), the **neutral groups** on the map (with buttons to make them hostile or wary), and in combat the **turn order**. **Hide / unhide monsters** switches monsters in or out of sneaking.
+Hostile, Neutral and Wary apply to the monster's whole group; Join party applies only to that one monster.
+
+The tab also lists the **monsters in the party** (and who plays each), the **neutral groups** on the map (with buttons to make them hostile or wary), and in combat the **turn order**: the arrows move a character up or down in the order for the rest of the fight, and **Skip next turn** skips that character's next turn. **Hide / unhide monsters** switches monsters in or out of sneaking.
 
 **Use it to:** run a villain's tactics yourself, have a monster surrender or bargain, turn a peaceful village hostile when the party steals, or give the ranger an animal companion.
 
