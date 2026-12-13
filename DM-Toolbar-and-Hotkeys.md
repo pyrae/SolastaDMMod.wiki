@@ -2,7 +2,7 @@
 
 ## The DM toolbar
 
-The toolbar appears on your screen whenever you're on a map. You can drag it around, and resize it with the big corner at its bottom right. The DM menu, the combat log copy and the players' PC Menu resize the same way.
+The toolbar appears on your screen whenever you're on a map or the campaign map. On the campaign map, Control, Fog and Pause are greyed out. You can drag it around, and resize it with the big corner at its bottom right. The DM menu, the combat log copy and the players' PC Menu resize the same way.
 
 | Button | What it does |
 |---|---|
@@ -12,6 +12,8 @@ The toolbar appears on your screen whenever you're on a map. You can drag it aro
 | **Pause / Resume** | Pauses or resumes the game for everyone (multiplayer only) |
 | **End turn** | Ends the current turn (combat only; shows on a second row) |
 | **Skip turn** | Click a character to skip its next turn; the turn order marks it until then (combat only; shows on a second row) |
+| **Random encounters** | Turns the game's random road encounters on or off (campaign map only; shows on a second row) |
+| **Fight now** | Starts a road encounter while the party travels (campaign map only; shows on a second row). See [Travel and voting](DM-Travel-and-Voting) |
 
 ## Keyboard shortcuts
 
