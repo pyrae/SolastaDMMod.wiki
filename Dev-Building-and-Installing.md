@@ -44,7 +44,7 @@ The version number is written in several places. Update all of them. The build o
 - Checks everything first and asks all its questions before changing anything: replace an unsupported Unity Mod Manager, replace a different Unfinished Business version, use the shipped settings.
 - Never deletes a player's file. Changed files are kept as `<name>.backup-<date-time>`, and a replaced Unfinished Business folder is moved to `<game>\Mods-backups\`.
 - Writes `Mods\SolastaDMMod\install-log.txt`.
-- Registers an uninstaller ("Solasta DM Mod" in Installed apps). It removes the DM Mod and, if ticked, Unfinished Business and Unity Mod Manager. It keeps the DM Mod's logs.
+- Registers an uninstaller ("Solasta DM Mod" in Installed apps). It removes the DM Mod and, if ticked, Unfinished Business and Unity Mod Manager. It keeps the DM Mod's Logs folder, exports and campaign-names.txt, and removes install-log.txt.
 - For tests: `/VERYSILENT /SUPPRESSMSGBOXES /DIR="<game folder>" /LOG=<file>` answers every question with its default. The uninstaller takes `/REMOVEUB` and `/REMOVEUMM`. Test against a fake game folder (an empty `Solasta.exe` plus `Solasta_Data\Managed\`), never a real install.
 
 ### Publish
