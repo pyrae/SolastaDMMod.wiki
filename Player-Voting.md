@@ -16,7 +16,7 @@ When the party sets off, all trip votes are cleared.
 
 ## Encounters on the road
 
-Sometimes the party runs into something while traveling. A window appears with **Fight**, **Ambush**, **Avoid** and **Proceed**. Click the one you want; it counts as a vote, and the DM decides what happens.
+Sometimes the party runs into something while traveling. A window appears with the potential options of **Fight**, **Ambush**, **Avoid** and **Proceed**. Click the one you want; it counts as a vote, and the DM decides what happens.
 
 ## Resting
 
