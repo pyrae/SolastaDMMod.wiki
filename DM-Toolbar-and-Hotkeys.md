@@ -10,8 +10,8 @@ The toolbar appears on your screen whenever you're on a map. You can drag it aro
 | **Control** | Lets you take over a monster by clicking it |
 | **Fog** | Lets you see through the fog of war (only on your screen) |
 | **Pause / Resume** | Pauses or resumes the game for everyone (multiplayer only) |
-
-During combat a second row appears with **End turn** (ends the current turn) and **Skip turn** (skips it; the turn order marks it as skipped).
+| **End turn** | Ends the current turn (combat only; shows on a second row) |
+| **Skip turn** | Skips the current turn; the turn order marks it as skipped (combat only; shows on a second row) |
 
 ## Keyboard shortcuts
 
