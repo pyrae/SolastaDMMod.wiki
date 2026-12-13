@@ -5,7 +5,7 @@ Tips for building a campaign in Solasta's Dungeon Maker that works well with the
 ## Other campaigns and maps
 The DM Mod works as a layer on top of the game rather than changing the campaign, so most campaigns should work with it, though we've only tested it with Solasta's main campaign, Crown of the Magister, and our own Dungeon Maker campaigns. As a rule, if a campaign can be played in multiplayer, the DM tools should work in it. That includes Solasta's other official campaigns and Dungeon Maker campaigns.
 
-A few tools need a Dungeon Maker campaign:
+These tools work only in Dungeon Maker campaigns, not in Solasta's official campaigns:
 - **Teleport** to another map
 - **Edit Spawn**: saving a monster as a new monster
 - **DM cues**, which you set up in the Dungeon Maker (see below)
