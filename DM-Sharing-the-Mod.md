@@ -5,7 +5,7 @@ Every player needs **exactly the same versions** of the DM Mod and Unfinished Bu
 | Download | What's in it |
 |---|---|
 | `SolastaDMMod-<version>-Setup.zip` | **Recommended.** A Windows Setup wizard that installs Unity Mod Manager, Unfinished Business, the DM Mod and its default Unfinished Business settings. |
-| `SolastaDMMod-<version>-Manual-Install.zip` | The same parts as loose files, with a step-by-step guide (`MANUAL INSTALL.txt`) for players who'd rather install by hand. |
+| `SolastaDMMod-<version>-Manual-Install.zip` | The same parts as loose files, with a step-by-step guide (`MANUAL INSTALL.txt`) for players who'd rather use Manual Install. |
 
 Each player needs only **one** of the two. `<version>` is the DM Mod's version number, for example `0.25.2`.
 
@@ -20,7 +20,7 @@ A release marked **Pre-release** is a test build.
 ## Point your players to the release
 
 Send your players the link to the release you're using, and tell them:
-1. Which download to use: the **Setup** zip, unless they'd rather install by hand.
+1. Which download to use: the **Setup** zip, unless they'd rather use Manual Install.
 2. To follow [[Player: Getting started|Player-Getting-Started]].
 
 Everyone must use the **same release as you**, not just whichever is newest. If a newer release comes out partway through a campaign, update together (see below).
@@ -51,7 +51,7 @@ Before the first session, ask each player to start Solasta, press **Ctrl+F10** a
 
 1. **Install the new version** on your own PC.
 2. **Send your players the link** to the new release.
-3. **Players install it:** the easiest way is to run the new Setup. Players who installed by hand follow the new guide, or, if only the DM Mod changed, replace the two files in their game's `Mods\SolastaDMMod` folder (`SolastaDMMod.dll` and `Info.json`).
+3. **Players install it:** the easiest way is to run the new Setup. Players who used Manual Install follow the new guide, or, if only the DM Mod changed, replace the two files in their game's `Mods\SolastaDMMod` folder (`SolastaDMMod.dll` and `Info.json`).
 4. **Everyone restarts the game completely.** Reloading a save isn't enough.
 5. **Check the versions** in Ctrl+F10 before you start. If they don't match, the game can go out of sync.
 
