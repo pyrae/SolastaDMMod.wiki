@@ -10,7 +10,6 @@ Players don't make group decisions directly: they vote, and you decide. You see 
 | **Resting** | A **Rest votes** panel at the top of the screen, once a player votes to rest | **Start short rest**, **Start long rest** or **Clear votes** |
 
 ### Starting a rest
-- The **Rest votes** panel appears once a player votes to rest.
 - When you start a long rest it works anywhere; no bed or campfire needed.
 - If the game won't allow it (for example, the party rested too recently), the panel tells you why and offers **Rest anyway**, **Wait for a new day, then rest**, or **Cancel**.
 - Rest votes are cleared once you start a rest.
