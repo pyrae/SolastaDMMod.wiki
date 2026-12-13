@@ -14,7 +14,7 @@ Each feature lives in its own file in the `SolastaDMMod` folder. This page is a 
 ## Screen and input
 | File | What it does |
 |---|---|
-| `DmToolbar.cs` | Host toolbar (DM menu, Control, Fog, Pause; End / Skip turn in combat) |
+| `DmToolbar.cs` | Host toolbar (DM menu, Control, Fog, Pause; End / Skip turn in combat; Random encounters / Fight now on the campaign map) |
 | `DmSpawnMenu.cs` | The DM menu window and its tabs; shared list rows, buttons and filters |
 | `DmMonitor.cs` | Second monitor (toolbar, DM menu, log copy); hover fix for the second monitor |
 | `DmLog.cs` | Copy of the combat log on the second monitor (game colors, hover details) |
@@ -48,7 +48,7 @@ Each feature lives in its own file in the `SolastaDMMod` folder. This page is a 
 | `DmTravel.cs` | Travel tab: encounter roll, Fight now, fight maps, custom monsters |
 | `DmVote.cs` | Player votes: encounter window, trips, rests |
 | `DmSurprise.cs` | DM picks who is surprised, or "no fight - make them wary"; stops wary/neutral monsters attacking outside combat |
-| `DmTurns.cs` | End turn / Skip turn |
+| `DmTurns.cs` | End turn / Skip turn; the turn order list in the Control tab (move up / down, Skip next turn) |
 | `DmWipe.cs` | Party wipe pauses instead of the defeat screen |
 | `DmExits.cs` | Widens exits to at least 6 x 6 |
 | `DmSaveNames.cs` | Fills the campaign name into fight-map save headers (`campaign-names.txt`) |
