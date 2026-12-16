@@ -21,6 +21,7 @@ Each feature lives in its own file in the `SolastaDMMod` folder. This page is a 
 | `DmOverlay.cs` | Top-of-screen messages |
 | `DmTooltip.cs` | Hover text in the DM menu |
 | `DmKeys.cs` | Typing in DM boxes doesn't fire game keys (runs before Unfinished Business) |
+| `DmStuckKeys.cs` | Releases a Shift, Ctrl or Alt the game wrongly thinks is held (Steam overlay) |
 | `DmInput.cs` | Hotkeys and input handling; map clicks and drags held back while a DM tool is waiting for the map |
 | `DmZoom.cs` | Extra zoom past the game's limit |
 | `DmCamera.cs` | Camera follows the party when the DM has no active heroes |
