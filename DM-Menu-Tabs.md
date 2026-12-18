@@ -57,7 +57,7 @@ Saved monsters live in your campaign inside every save, so players get them auto
 - **Target:** **Area** or **Single**.
 - **Caster:** **Works without a caster**, or **Needs a caster** (these only work with **Cast as**).
 
-Some spells have copies with the same name (versions from Unfinished Business, invocations or items). They're hidden unless you click **Show variants**. **Reset** puts every filter back to **All**, hides the variants again and clears the search.
+Some spells have copies with the same name (versions from Finishing Business, invocations or items). They're hidden unless you click **Show variants**. **Reset** puts every filter back to **All**, hides the variants again and clears the search.
 
 **Use it to:** heal a dying hero, raise the dead, curse someone who reads the wrong scroll, let a villain cast a spell it doesn't normally have, or have a stone statue breathe fire.
 

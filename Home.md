@@ -5,6 +5,9 @@ A Unity Mod Manager mod for *Solasta: Crown of the Magister* that lets one perso
 > [!NOTE]
 > I made the DM Mod, and this wiki, with a lot of help from AI. When editing the wiki, I left in more of the AI's explanations than I took out, since I'd rather a page say too much than too little. If anything seems off, in the mod or in these pages, please let me know: [open an issue](https://github.com/pyrae/SolastaDMMod/issues/new/choose) or post in [Discussions](https://github.com/pyrae/SolastaDMMod/discussions).
 
+> [!NOTE]
+> **Version 0.30 is ready but not released yet.** It needs a Finishing Business release with a fix we sent them ([pull request 226](https://github.com/SolastaFinishingBusiness/SolastaFinishingBusiness/pull/226)), so that Finishing Business loads with the latest Unity Mod Manager. If they accept it, we'll release 0.30 here.
+
 ## Pick your section
 
 | I am... | Start here |
@@ -45,7 +48,7 @@ A Unity Mod Manager mod for *Solasta: Crown of the Magister* that lets one perso
 ## Some Special Rules...
 - **The host is the DM.** Whoever hosts the multiplayer room is the DM for that session. Only the DM can save. If the DM leaves, everyone goes back to the main menu.
 - **The DM sidelines a placeholder character.** The game makes the DM bring at least one character into the game. It's only a placeholder for the DM, so the DM sidelines it (takes it out of play) in the DM menu's **Party** tab. See [DM: Getting started](DM-Getting-Started).
-- **Everyone needs the mod.** The DM and every player need the same versions of the DM Mod and the Unfinished Business mod, and the same Unfinished Business settings, plus Solasta (all DLCs recommended) and Unity Mod Manager **0.24.0 to 0.27.10** (see Requirements below). For simplicity and ease of use we created one download, with a Setup wizard, that installs all of the mods required. See [Player: Getting started](Player-Getting-Started).
+- **Everyone needs the mod.** The DM and every player need the same versions of the DM Mod and the Finishing Business mod, plus Solasta (all DLCs recommended) and the latest Unity Mod Manager (see Requirements below). Finishing Business gives every player the DM's settings when they join. See [Player: Getting started](Player-Getting-Started).
 - **Full DM tools in multiplayer; practice mode in single player.** In single player most DM tools work on your PC alone; a few work only in multiplayer. See [DM: Practice mode](DM-Practice-Mode).
 - Has not been tested with other mods. Not compatible with mods that install their own winhttp.dll.
 
@@ -53,11 +56,10 @@ A Unity Mod Manager mod for *Solasta: Crown of the Magister* that lets one perso
 
 - *Solasta: Crown of the Magister*
 - **Solasta's DLCs (recommended):** Primal Calling, Lost Valley, Palace of Ice and Inner Strength. The *Lightbringers Edition* on Steam bundles the game with all of them. The DM Mod has only been tested with every DLC installed. From the game's code, we think players don't need any DLC, because in multiplayer the game shares the host's (DM's) DLCs with everyone. We haven't been able to test this. If you play with some DLCs missing, please tell us how it went in Discussions or Issues.
-- **Unity Mod Manager 0.24.0 to 0.27.10.** Don't use a newer Unity Mod Manager; the mod needs 0.27.10 or older.  This is an Unfinished Business requirement. [Download](https://www.nexusmods.com/site/mods/21)
-- **Unfinished Business** (tested with 1.5.97.127): [download](https://github.com/EnderWiggin/SolastaUnfinishedBusiness/releases)
+- **Unity Mod Manager**, the latest version: [download](https://www.nexusmods.com/site/mods/21)
+- **Finishing Business**, the latest release: [download](https://github.com/SolastaFinishingBusiness/SolastaFinishingBusiness/releases)
 
-> [!IMPORTANT]
-> ***The DM Mod's downloads already include Unity Mod Manager 0.27.10 and Unfinished Business 1.5.97.127, so players don't need to fetch them separately. The links above are for anyone installing everything themselves.***
+The DM Mod's download holds only the DM Mod. If Finishing Business is missing or too old, the DM Mod says so at the main menu and stays off.
 
 ## Problems or questions
 
@@ -65,11 +67,11 @@ Found a bug, or have an idea for a new feature? [Tell us on GitHub](https://gith
 
 ## Credits
 
-The downloads include, unchanged:
-- **Unfinished Business** 1.5.97.127 from [EnderWiggin's GitHub](https://github.com/EnderWiggin/SolastaUnfinishedBusiness) (MIT License), a fork of [jayleew's](https://github.com/jayleew/SolastaUnfinishedBusiness), which is a fork of [VenomousBanshee's original](https://github.com/VenomousBanshee/SolastaUnfinishedBusiness). All credit for Unfinished Business goes to its authors and contributors.
-- **Unity Mod Manager** 0.27.10 by [newman55](https://www.nexusmods.com/site/mods/21) (MIT License).
+The DM Mod runs with, but doesn't include:
+- **Finishing Business** from [its GitHub](https://github.com/SolastaFinishingBusiness/SolastaFinishingBusiness) (MIT License), which continues Unfinished Business: a fork of [EnderWiggin's](https://github.com/EnderWiggin/SolastaUnfinishedBusiness), a fork of [jayleew's](https://github.com/jayleew/SolastaUnfinishedBusiness), which is a fork of [VenomousBanshee's original](https://github.com/VenomousBanshee/SolastaUnfinishedBusiness). All credit for Finishing Business and Unfinished Business goes to their authors and contributors.
+- **Unity Mod Manager** by [newman55](https://www.nexusmods.com/site/mods/21) (MIT License).
 
-The DM Mod is not affiliated with or endorsed by the authors of Unfinished Business or Unity Mod Manager, or by Tactical Adventures.
+The DM Mod is not affiliated with or endorsed by the authors of Finishing Business, Unfinished Business or Unity Mod Manager, or by Tactical Adventures.
 
 ## Support the mod
 

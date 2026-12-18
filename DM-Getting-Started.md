@@ -2,13 +2,14 @@
 
 As the DM you host the game. Your players join, and you get a set of tools to run the session live: pause the game, add monsters, cast spells, hand out items, roll for the heroes, move time forward and more. Everything you do shows up on every player's screen at the same moment.
 
+> [!NOTE]
+> **Version 0.30 is ready but not released yet.** It needs a Finishing Business release with a fix we sent them ([pull request 226](https://github.com/SolastaFinishingBusiness/SolastaFinishingBusiness/pull/226)), so that Finishing Business loads with the latest Unity Mod Manager. If they accept it, we'll release 0.30 here.
+
 ## Set up your PC
 
 1. **Have Solasta's DLCs installed (recommended):** Primal Calling, Lost Valley, Palace of Ice and Inner Strength. (The *Lightbringers Edition* on Steam includes them all.) The DM Mod has only been tested with every DLC installed. We think players don't need any DLC, because in multiplayer the game shares the host's (DM's) DLCs, but we haven't been able to test that. If you try it, please tell us how it went.
-2. **Install the mod with the same download your players use.** The Setup download installs Unity Mod Manager 0.27.10, Unfinished Business, the DM Mod and the Unfinished Business settings in one go. The steps are the same as for a player: see [[Player: Getting started|Player-Getting-Started]]. To get the downloads, see [[Sharing the mod with players|DM-Sharing-the-Mod]].
-3. **Get your players set up** with exactly the same versions of the DM Mod and Unfinished Business, and the same Unfinished Business settings. See [[Sharing the mod with players|DM-Sharing-the-Mod]].
-
-If you'd rather install the parts yourself: Unity Mod Manager **0.24.0 to 0.27.10** from [Nexus Mods](https://www.nexusmods.com/site/mods/21) (newer versions don't work with Unfinished Business), and Unfinished Business from its [releases page on GitHub](https://github.com/EnderWiggin/SolastaUnfinishedBusiness/releases) (tested with version 1.5.97.127). Then follow `MANUAL INSTALL.txt` in the Manual-Install download from step 4.
+2. **Install the same way your players do:** the latest Unity Mod Manager, the latest Finishing Business, then the DM Mod. See [[Player: Getting started|Player-Getting-Started]].
+3. **Get your players set up** with exactly the same versions of the DM Mod and Finishing Business. Finishing Business gives them your settings when they join. See [[Sharing the mod with players|DM-Sharing-the-Mod]].
 
 **After every update:** install the new version on your PC, send your players the link to the new release, and have everyone restart the game completely. Reloading a save isn't enough.
 

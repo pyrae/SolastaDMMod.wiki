@@ -20,4 +20,4 @@
 - Custom crafting
 - Gathering food and crafting ingredients
 - Distance-based voice chat in Discord
-- Support for newer Unity Mod Manager versions
+- Use Finishing Business's vote window for the DM Mod's votes (it looks nicer); then decide how a paused game handles its approval vote

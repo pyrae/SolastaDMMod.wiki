@@ -3,9 +3,9 @@
 The Solasta DM Mod is a C# mod for *Solasta: Crown of the Magister*. It lets the host of a multiplayer game act as a live Dungeon Master, with tools that stay in sync on every player's PC.
 
 ## How it's built
-- **Loaded by Unity Mod Manager** (supported versions 0.24.0 to 0.27.10). Entry point: `SolastaDMMod.Main.Load`.
+- **Loaded by Unity Mod Manager** (the latest version). Entry point: `SolastaDMMod.Main.Load`.
 - **Changes the game with Harmony patches**: small hooks that run before or after the game's own methods.
-- **Depends on Unfinished Business**, a large community mod. The DM Mod loads after it (see `Requirements` and `LoadAfter` in `Info.json`).
+- **Runs with Finishing Business**, a large community mod that continues Unfinished Business. The DM Mod loads after it (`LoadAfter` in `Info.json`) and checks at startup that it's there, loaded and at least the tested version (`DmStartupCheck.cs`); if not, the DM Mod stays off and says why.
 - **Uses the game's own multiplayer layer** (Photon) for its network messages.
 
 ## Code layout
@@ -35,4 +35,4 @@ Spells and traps the DM triggers don't name the DM.
   - `Mods\SolastaDMMod\Logs\CombatLog_<campaign>_<playthrough>.txt`: the DM's combat log file (DM's PC only).
 
 ## Before you change game behavior
-Check how the game itself does it first: the decompiled game code, Unfinished Business's source, and the [[game behavior notes|Dev-Game-Notes]]. Solasta often has an existing method or pattern you can hook instead of rebuilding it.
+Check how the game itself does it first: the decompiled game code, Finishing Business's source, and the [[game behavior notes|Dev-Game-Notes]]. Solasta often has an existing method or pattern you can hook instead of rebuilding it.
