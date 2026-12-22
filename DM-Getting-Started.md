@@ -2,9 +2,6 @@
 
 As the DM you host the game. Your players join, and you get a set of tools to run the session live: pause the game, add monsters, cast spells, hand out items, roll for the heroes, move time forward and more. Everything you do shows up on every player's screen at the same moment.
 
-> [!NOTE]
-> **Version 0.30 is ready but not released yet.** It needs a Finishing Business release with a fix we sent them ([pull request 226](https://github.com/SolastaFinishingBusiness/SolastaFinishingBusiness/pull/226)), so that Finishing Business loads with the latest Unity Mod Manager. If they accept it, we'll release 0.30 here.
-
 ## Set up your PC
 
 1. **Have Solasta's DLCs installed (recommended):** Primal Calling, Lost Valley, Palace of Ice and Inner Strength. (The *Lightbringers Edition* on Steam includes them all.) The DM Mod has only been tested with every DLC installed. We think players don't need any DLC, because in multiplayer the game shares the host's (DM's) DLCs, but we haven't been able to test that. If you try it, please tell us how it went.

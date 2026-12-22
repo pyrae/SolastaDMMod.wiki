@@ -2,9 +2,6 @@
 
 What you need to know to join a game of *Solasta* run by a live Dungeon Master (DM). The DM hosts the game, and you join it like any other multiplayer game. This page gets you set up.
 
-> [!NOTE]
-> **Version 0.30 is ready but not released yet.** It needs a Finishing Business release with a fix we sent them ([pull request 226](https://github.com/SolastaFinishingBusiness/SolastaFinishingBusiness/pull/226)), so that Finishing Business loads with the latest Unity Mod Manager. If they accept it, we'll release 0.30 here.
-
 ## What you'll need
 
 | What | What it is |
