@@ -11,6 +11,7 @@ Each feature lives in its own file in the `SolastaDMMod` folder. This page is a 
 | `DmSettings.cs` | DM settings (message look, fog strength, second monitor, cue banner text) |
 | `Info.json` | Mod ID, version, Unity Mod Manager version, loads after Finishing Business |
 | `DmStartupCheck.cs` | At startup: Finishing Business missing, not loaded, older than tested, or Unfinished Business instead: the DM Mod stays off and says why at the main menu |
+| `DmGuard.cs` | Keeps an error in one DM tool from stopping the others: full details once in the mod's log, repeats only counted, one message per tool for the DM |
 
 ## Screen and input
 | File | What it does |
@@ -65,3 +66,8 @@ Each feature lives in its own file in the `SolastaDMMod` folder. This page is a 
 | `build-package.ps1` | Builds the download, `SolastaDMMod-<version>.zip` (see [Building and installing](Dev-Building-and-Installing)) |
 | `START HERE.txt` | The install guide inside the download |
 | `CREDITS.txt` | Credits, inside the download (the DM Mod's own license is copied in from the repository's `LICENSE`) |
+
+## Tests (`Tests` folder)
+| File | What it does |
+|---|---|
+| `run.sh` | Runs the DM Mod's test programs without starting the game (Git Bash). The top of the file says which folders to set |
